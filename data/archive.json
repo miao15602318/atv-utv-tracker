@@ -369,9 +369,9 @@
     "id": "5c756d6822da77645d8146fc",
     "title": "Camso Powersports Brings Back the Camoplast Name for ATV and UTV Tracks",
     "lang": "en",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84cWNNTlY1RkpJbUVkNlBjdXVpaW1UT1RJTTFSVDFMdVFkbGdSd0hKNFBSSFJWRjUtSzNzc2JNa0pXNXdMZ2ZvLWZSNk9wRlRGYURXSnQtcHltQkZtc1NqUFlVUXdoeGw4c2VwMg?oc=5",
+    "url": "https://utvguide.net/camso-powersports-camoplast-utv-tracks/",
     "source": "UTV Guide",
-    "published": "2026-12-05T02:58:08+00:00",
+    "published": "2026-12-05T02:55:57+00:00",
     "first_seen": "2026-12-05T08:23:52+00:00",
     "regions": [
       "Unknown"
@@ -395,6 +395,7 @@
       "Oceania"
     ],
     "query_kinds": [
+      "direct_newsroom",
       "discovery",
       "query_probe"
     ],
@@ -414,7 +415,9 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "no_professional_event",
-    "score": 0
+    "score": 0,
+    "publisher_date_basis": "publisher",
+    "discovery_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84cWNNTlY1RkpJbUVkNlBjdXVpaW1UT1RJTTFSVDFMdVFkbGdSd0hKNFBSSFJWRjUtSzNzc2JNa0pXNXdMZ2ZvLWZSNk9wRlRGYURXSnQtcHltQkZtc1NqUFlVUXdoeGw4c2VwMg?oc=5"
   },
   {
     "id": "3d78e696e594515fb5676a89",
