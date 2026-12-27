@@ -1,5 +1,685 @@
 [
   {
+    "id": "0184f47864b243820e0c92e0",
+    "title": "\"Historia na dobranoc\" – Odcinek 43: Canfeza i Mahir zostają sami w lesie! Czy zapomną o wzajemnych urazach? (streszczenie)",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSFA1WjYtNjRTQ1FnU3g2U2hHeGdQbG1PTXc2YjNEc2V5elpkcGZtWnlCLTh1dDhBWEs3RFFKN3BkRFhNMUZEMjl5SkkyQzg0ZVBaLVB3RlBMVjkya1A3R1hKQ283NmhzakNlS19SMUloWGVTNjRLVURTbjYwLVNnWWd5ZTY0VEttZzhJbUdMWENqMkh4WF9qbzF6SWVZVDBpZ0ctWQ?oc=5",
+    "source": "Telenovela.pl",
+    "published": "2026-12-27T05:30:02+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.telenovela.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "pl": "\"Historia na dobranoc\" – Odcinek 43: Canfeza i Mahir zostają sami w lesie! Czy zapomną o wzajemnych urazach? (streszczenie)"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "a695d635c8543d7ecabf5ea7",
+    "title": "Liberty County hunter discovers human remains beneath overturned ATV near Midway",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRG1BaG9OWEdyQ3E2QnpBSzRvMXRXRjdkczdkYTFYdVNWUGc5cjNfUWYwM1BaM0VGM0d1T0t2bkhJQkx6b3lzNmx0RU1rWG5OSnNkU2gxVk1JM29jM3JhTmpiVTV4LW12UDZNanhxaWMtZ1J0cm4xRUROSVFSTTlyYjc0blJxSzF0OF9zcHk2aEE1QWZWUDlETmdoZzFyNlFoUG94c1FqYkJSeDQ2RExaS0UwZFU2Q242eVE?oc=5",
+    "source": "WJCL",
+    "published": "2026-12-27T04:12:00+00:00",
+    "first_seen": "2026-12-27T06:29:40+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "US"
+    ],
+    "source_domain": "www.wjcl.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "query_probe"
+    ],
+    "translations": {
+      "en": "Liberty County hunter discovers human remains beneath overturned ATV near Midway"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "09b421a6fb8d99819b6c60c9",
+    "title": "Kodiak 700 EPS SE | Quad 4x4 | Quad rando | 2025 | Yamaha Motor",
+    "lang": "fr",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcExaR0stRmFuYTZmVFhVNTduUDUyTjBsZ01wTVI2Y3hXbjhvWDR6UzJxS2ZhQTVFeXByckFyOTRqaTluRmpGd3FaSlNab3JJQWoyeGVyMGs2bmZjOE81NEd5aDVUOTVBRHg2UUJ4dWhicE5ScmJrSlVCVWFsajU5Q0JmeGR6Y0U4R096R0xYWi10RjU1SkNVNA?oc=5",
+    "source": "Yamaha Motor Europe",
+    "published": "2026-12-27T03:14:59+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "FR"
+    ],
+    "source_domain": "www.yamaha-motor.eu",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "fr": "Kodiak 700 EPS SE | Quad 4x4 | Quad rando | 2025 | Yamaha Motor"
+    },
+    "source_tier": "official",
+    "source_search_edition": "DE",
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Yamaha"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "84533ed3becab5e2607d5aa0",
+    "title": "Ein seltsames Paar (Komödie): Sonntag, 27.12., 11:15, ATV 2",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uZzg0enV3MVV0YlpLZlNWSFBfTFoxVXVreW9rWU91TGNQRkpTdnpBNGl6MEt6REpxQmhtMUhuOEIzb1NCNTVnaTZlbUtENnI5RlJzQi0yZzM2Z0FucGFXY2tudXBDUFBaVkJCeDFLVWFqMU9uV3c?oc=5",
+    "source": "tele.at",
+    "published": "2026-12-27T03:06:42+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT",
+      "CH",
+      "DE"
+    ],
+    "source_domain": "www.tele.at",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "de": "Ein seltsames Paar (Komödie): Sonntag, 27.12., 11:15, ATV 2"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "0a477f02c5d4c234dff1199b",
+    "title": "Santa in Training (Familienfilm): Montag, 28.12., 03:30, ATV",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yZ0dSbGdZZTRTZkhVM0pOMFVydkxqeHg4S1pNRnNhSklwSnl4QTFuU2F2VzlXZlpVOFl5WWY2Q1NPdzhldHZsWTNRUGVTbWlfb1UtVDlPbF9UWUNzS3EyREZYWXJPTWFxU09OSkoyT1RGQXdh?oc=5",
+    "source": "tele.at",
+    "published": "2026-12-27T03:06:13+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT",
+      "DE"
+    ],
+    "source_domain": "www.tele.at",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "de": "Santa in Training (Familienfilm): Montag, 28.12., 03:30, ATV"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "a31c4456166cac65c6d7716e",
+    "title": "After Passion (Liebesdrama): Montag, 28.12., 00:10, ATV",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CbERYc1ZWSWs2S0dqUWdxdWVVVDI0RER3cEl0aG5Ba1d4bmo5aGJJT3o2T0ZoVVRaMzh4TzdIZGxvYm43MElJM1ZUMnA0UkRSTmJSV05vWEtKbEMyZU9WRmFpalU0amVZZWxieDBPYw?oc=5",
+    "source": "tele.at",
+    "published": "2026-12-27T03:06:11+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT",
+      "CH",
+      "DE"
+    ],
+    "source_domain": "www.tele.at",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "de": "After Passion (Liebesdrama): Montag, 28.12., 00:10, ATV"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "de9258d222052f8fac51c990",
+    "title": "Step Up: All In (Tanzfilm): Montag, 28.12., 03:35, ATV",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01M2N3ZDRhSlYxcEE0T2FtTDhoRHRDZU5jeXVQNnhUZV9KYnA5eHY1aTc0OXpIcS1KNEZDWEUyQ0c3UWt5d0xDczlDQy03QjA0WkVEd3lBbWtOZUJ5ckZzaXJQbVVTbDNMZklHX09UR1E?oc=5",
+    "source": "tele.at",
+    "published": "2026-12-27T03:06:11+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.tele.at",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "de": "Step Up: All In (Tanzfilm): Montag, 28.12., 03:35, ATV"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "d056556c515b97da6683823a",
+    "title": "Step Up: All In (Tanzfilm): Sonntag, 27.12., 14:00, ATV",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIcVFMYnBZZGZmc3VhTGlkaUFYYi10ajFsRlhGTWxhSWw1MlVmZVBqSjMwMU5GUjZlcVBNX0o4SG5lOHhmSEpiblp4RW8yaHVjM1JIdlROLWs5Z1JPWTNGQklJSXpGYnhlc2d1OVo4Z2U?oc=5",
+    "source": "tele.at",
+    "published": "2026-12-27T03:03:18+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CH",
+      "DE"
+    ],
+    "source_domain": "www.tele.at",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "de": "Step Up: All In (Tanzfilm): Sonntag, 27.12., 14:00, ATV"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "7c4eb9a394ae7507308e3b9f",
+    "title": "30 über Nacht (Komödie): Sonntag, 27.12., 22:20, ATV",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90Mzc2Z21ZZHhudUFzTFllTG5PUkZXYlR2Z1NkM1E0ajVabHBzelNOSm1oRzNSQVdpNEU4d1cxRHY1UU5lc0R5RElENlJMa0p0by12MnJvTkd3bFhsMEg3RzZWVVhNS2VORUlhcFZjRQ?oc=5",
+    "source": "tele.at",
+    "published": "2026-12-27T03:03:00+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT",
+      "CH",
+      "DE"
+    ],
+    "source_domain": "www.tele.at",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "de": "30 über Nacht (Komödie): Sonntag, 27.12., 22:20, ATV"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "6db3f3a6a692ac25f469b920",
+    "title": "Juvenile Airlifted Following ATV Rollover Crash In Victorville",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOXzBYd19MemRjQmJwUm9nUHhKWnFjblhhRlpMRC1wVkpCNkN1cHlBQTZnZGQ3VW13bzNVR1RaelQtVnhCRjdHUTZWemRtd0xtWkg3M0cySVprcVF2VUlxRFNCcG4zM1FHekI1b1J0cGxpMU9YcEg1X1JaMEhDVDV3eE1kYTlXQ2FnNUJISg?oc=5",
+    "source": "VVNG",
+    "published": "2026-12-27T02:43:20+00:00",
+    "first_seen": "2026-12-27T06:29:40+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "US"
+    ],
+    "source_domain": "www.vvng.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "query_probe"
+    ],
+    "translations": {
+      "en": "Juvenile Airlifted Following ATV Rollover Crash In Victorville"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "incident_or_out_of_scope",
+    "score": 0
+  },
+  {
+    "id": "2fce27862382d8f19b2ce6bb",
+    "title": "Boxing Day and January sales: Five common online scams shoppers should watch out for",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5MXdtczR3WVFUOWJ2eHMwQmY0a3VpTnlGbzFqMGVQWGUwOFVxWXVmZU5FTHFhNkF4TVlMTUlweFZNS0JrSVcwVG5mdlFsS2xlR2RqX05QNzV5QTBLdGc?oc=5",
+    "source": "ATV Today",
+    "published": "2026-12-27T00:53:10+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "US"
+    ],
+    "source_domain": "www.atvtoday.co.uk",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "query_probe"
+    ],
+    "translations": {
+      "en": "Boxing Day and January sales: Five common online scams shoppers should watch out for"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Market"
+    ],
+    "roles": [
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "7b2eb00400cfa47e1af5d82b",
+    "title": "One person injured in ATV rollover",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zNW1abHdCRFd5NGZLeUd2SnZUOFgyMlVpU3d6WHJjNGlCOWNCQnpGNXh1RUozTTdOWGRacGd5cThYNkRhVlZ2SGZ6TUJaR01USk1sdTc4ZWZiT0tjZjJvNFJ1UXNwdDQ2OW1MNFJPb0xEUjY3WG84?oc=5",
+    "source": "KVIA",
+    "published": "2026-12-27T00:22:40+00:00",
+    "first_seen": "2026-12-27T06:29:40+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "US"
+    ],
+    "source_domain": "kvia.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "query_probe"
+    ],
+    "translations": {
+      "en": "One person injured in ATV rollover"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "incident_or_out_of_scope",
+    "score": 0
+  },
+  {
+    "id": "0bd615baa2c4fa64f34b205c",
+    "title": "Josh Allen gives Bills linemen Can-Am Defenders",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sZzRqNnFGYk5XUjhRYUNkN2dVNy0xMEMyT3dacjNOdDg4RkU0VjAwTW02dlN4dU50VllfbUxOaDBhd0tYay1BTFhXX21SMmhPQUhCVS1rb09ZQ1hrcWdDUWpfQXJFeWxxZGlLaWV3?oc=5",
+    "source": "ContentGrip",
+    "published": "2026-12-27T00:09:12+00:00",
+    "first_seen": "2026-12-27T06:29:41+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CA"
+    ],
+    "source_domain": "www.contentgrip.com",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "brand_watch"
+    ],
+    "translations": {
+      "en": "Josh Allen gives Bills linemen Can-Am Defenders"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Can-Am"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "437c1c44cf7e0ba2af559716",
+    "title": "VIDEO: Germania vs America! Liniuță între Porsche 911 GT3 RS și Chevrolet Corvette Z06",
+    "lang": "ro",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeDJMaFlZY0cyUUxfc0tmNjFjdU9YdnhBZUVsVzdkaEFHMk11TzhxNk9Dd3ZlRzVfZ3lDbm42aUtGWjQxeEt0VWdvbHVYTUg4ZG1uTmc5dTZhRjhYYnNjemk4Y2ltYklRV3lJVDBydVNMTkRGWElQUUVrUnV4V1VyRExrSk1hVDdPUUdNVWZ1S1ZNQ1J0NHlOUi11c3V3ckoyRVVpMXVWN0k5aUxiZGUyQVJuVDBDdm92cm0welBCSlNBZmhmdG1SZzk0Zw?oc=5",
+    "source": "Automarket",
+    "published": "2026-12-26T23:39:23+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RO"
+    ],
+    "source_domain": "www.automarket.ro",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ro": "VIDEO: Germania vs America! Liniuță între Porsche 911 GT3 RS și Chevrolet Corvette Z06"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RO",
+    "source_country": "RO",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "41034fa6125ef9c53288863e",
+    "title": "Свежие мотоциклы Jawa-350 уже привезли в Россию: во сколько обойдется легенда времен СССР",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hV0hMSHF0MHBrVkw0VDFjZk9ENS1obTdHV29QX0tQTTZzQURIakRSa0hxdWcyNUdHRnNUaVZXQVRkV2JNOGY2cw?oc=5",
+    "source": "Про Город Киров",
+    "published": "2026-12-26T22:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Russia & CIS"
+    ],
+    "editions": [
+      "KZ",
+      "RU"
+    ],
+    "source_domain": "progorod43.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "ru": "Свежие мотоциклы Jawa-350 уже привезли в Россию: во сколько обойдется легенда времен СССР"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "title",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "0ca90c2dda97ed77c3d46e0c",
+    "title": "重くて大きいだけじゃない！ ハーレー純正の新型トライクは想像以上によく走る【RIDE HARLEY】",
+    "lang": "ja",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxbnpXOGkxZExZYkw5Z2FsNDFwQUQxSWhqU1g1cS1WTkh3U1d2ZENQVHgxOGctMEIxZ1A2XzJIQndWUGN2c1dJdkNwMA?oc=5",
+    "source": "Webオートバイ",
+    "published": "2026-12-26T21:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "JP"
+    ],
+    "source_domain": "www.autoby.jp",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ja": "重くて大きいだけじゃない！ ハーレー純正の新型トライクは想像以上によく走る【RIDE HARLEY】"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "JP",
+    "source_country": "JP",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "a7770f89d4b9d1ef5df42ccc",
+    "title": "Zakaz wjazdu motocykli na ulice Warszawy pod lupą. Już pierwsze ustalenia szokują",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcGJHZWhqU004Ums3VTVEVW1UTXVjNzFRNWpNUmNYV3k4d1hwVUVjNUtuY05vMTExdDktV3pveDRPOUdIMXhPME5sZTNIQ2g3QURpSHpaOWg4U0d4elE5S1pYb3A3bVp4dmd2ZWVuOHNSbTVOYVBNcmFNVHZyMGg3N3BCY1Z0S3VtWWJYSGVuWXlSNzFUOVVLUTkySWRmci1QUVVrTjBwYVVJck9GNnhyNllmVTI?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T20:37:00+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Zakaz wjazdu motocykli na ulice Warszawy pod lupą. Już pierwsze ustalenia szokują"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "daf1ad436676d93344599f5c",
     "title": "Ottantanovenne cade in casa a Cantalupo, i soccorsi possono arrivare solo col quad",
     "lang": "it",
@@ -78,6 +758,45 @@
     "score": 0
   },
   {
+    "id": "0f00fc504bb3c565238b8a67",
+    "title": "ATV Adventures: Remembering trouble on the Hole ATV Trail",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHQ5LVBwWGVxOG5qZEtNRHRLWXl6ak5BYWpXc2hXejBzX2IxVjR1WGdvSE9sLWhMZm0xV0hCLVBuQnkyTS10RFJOUGc5Q2EtUnc5MDVDRlhXN1VndXp1RTl4Z3hBU2RDY2dwSG55Zzc4WXU3LUpQcFJLalBLeVhENWZnQjBuTFZOZGZmeF93SklzVkplZ2NmX1NNQmp2OWhDaEVhM1o3dGhRMEVXeDNZVUh1QmFoQQ?oc=5",
+    "source": "Standard-Examiner",
+    "published": "2026-12-26T20:08:04+00:00",
+    "first_seen": "2026-12-27T06:29:40+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "US"
+    ],
+    "source_domain": "www.standard.net",
+    "query_regions": [
+      "North America"
+    ],
+    "query_kinds": [
+      "query_probe"
+    ],
+    "translations": {
+      "en": "ATV Adventures: Remembering trouble on the Hole ATV Trail"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "f59e6b3be52ead96e868a3db",
     "title": "Operação Verão em Macaé: Guarda Municipal patrulha praias com quadriciclos",
     "lang": "pt",
@@ -114,6 +833,84 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "90ff93a27a3d7fa77c869197",
+    "title": "Standard Traktoren: Steyr MT 9105 Profi kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RYXVqWWVLbWk5Uk45NFV0SDhVNEJwdjA2RWFvcGhPQjdQZzIzYkMydGRqdk01T1VVeU5xWUJtam00VGNsMW1SdjdhTVA1X1YwRE9idV9Nc2pyazNPTHV3TWVBM3JNdldFOHdIeGlsUjU3NmNZRjFHSUd5TFlmdE0?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-26T19:49:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Standard Traktoren: Steyr MT 9105 Profi kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "1a7cbf2f3eedc1e365070686",
+    "title": "Standard Traktoren: Steyr Kompakt 4090 Hi-Lo kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbTY0YThGRm5vM0ZUcmVLWWtMcVE5eGlpQlhxNUp3YzZ0QzJsS1J3V0JuSl9iRU5LYlNsblhHRWw2aU1FcnBzT1FzR1FMMk9wOW1tT3JpeExua1MwN2pfYnpVTlpFS3ZDU1RtMUFVeFVRMnJBWWtyWVdBeU13a2hsYWlXRHk5QQ?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-26T19:43:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Standard Traktoren: Steyr Kompakt 4090 Hi-Lo kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -156,6 +953,45 @@
     "score": 0
   },
   {
+    "id": "0ca613a1a37e5df4625cd047",
+    "title": "MHP MYK yedek üyesi Mesut Gönül, Bolu'da ATV kazasında yaşamını yitirdi",
+    "lang": "tr",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMVBtcXRHUTlLeTZMbWRtRlM0a3VYYXVCcE0xQ3lwWXlGY0JwS2RVRUp3LWEwTVRaejJaUFFkcjdqNkhUaGcwWUsyb05wcnZpc1JnOEo0VkV4QnpoVFYyNWZvNExNUHpfdW81MUV3M05CaTlrbHpuUGZVWWM3aFlCb2czdzA0MGMtVXlLdTlmNktNUDEzMWRNYTB3ZUJvQ1dhbXc?oc=5",
+    "source": "24 Saat Gazetesi Ankara",
+    "published": "2026-12-26T18:57:00+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "TR"
+    ],
+    "source_domain": "www.24saatgazetesi.com",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "tr": "MHP MYK yedek üyesi Mesut Gönül, Bolu'da ATV kazasında yaşamını yitirdi"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "24982fb871c077ef045b6bf9",
     "title": "Christmas charts 2026: Are streaming plays drowning out the songs people actually buy?",
     "lang": "en",
@@ -182,6 +1018,84 @@
     "source_tier": "general",
     "source_search_edition": null,
     "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "8d452d5099f31f73393dfcb2",
+    "title": "Nå blir det snart påbudt å bruke hjelm på ATV. Slik vil politiet i Hardanger håndheve den nye loven",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT0o2bDVWUFExLTBGSE5yeHlMd3Y1UFo3cjZ4R1BxTkk2QjFwa1p1ZllQZk5SeDFfeUZEelBUeHAwUTV2bGkxel9FZlZRblh1a1U2YnQ2YmY4WWV1czU3bVhWSjNDVC12N3pKNDRvR2lzbzFvS0U0dC12N0lSeUJwcXU5STNxcDhlME1yN1l0Vl9wODBseEJ1VUlZRXUxUWhRN2NuQVpNNGkzVi03bkd1ZFV0OVpFUS1ycEJYaFcyeXdtRVJyTW1SZ1hXbEotZFZjeHBrMHpINURRbTdlSm8xQw?oc=5",
+    "source": "Hardanger Folkeblad",
+    "published": "2026-12-26T18:50:00+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.hardanger-folkeblad.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Nå blir det snart påbudt å bruke hjelm på ATV. Slik vil politiet i Hardanger håndheve den nye loven"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "c004e2f77170af5754abcda6",
+    "title": "MZ ETS 250 Trophy Sport. Tak pożądany na Zachodzie, że do Polski trafiła tylko 1 sztuka",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNmdsUE1FT1JyaTM2Y3daZ25ZejIwNEZ3VDJNR3VWUE56X1ZqVk5aQVRNYllEVzl6dXlsRlZlazNhUmVGQ2lJcFJhSENfT2pSR3FVTkxEeTBtQzBkUTZadUp2cFptaXJ0R25xWGdTbi1oUVh4MGNNTjVialgtTUlhb2RfSUd6WEFMVThybFNjUHhJUXJNMnJkMFQzWHZKc0Fic0FySGxuU0d5T1hoWFRBdHdMZmtIVkpIcnVv?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T18:33:00+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "MZ ETS 250 Trophy Sport. Tak pożądany na Zachodzie, że do Polski trafiła tylko 1 sztuka"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
@@ -238,6 +1152,47 @@
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "88c54d03efe015ca172d1415",
+    "title": "ATV/UTV/Quads/Motorschlitten: CFMOTO CForce 450 S, EZ 2019 kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVUd3QWtsSTRjakE4cU5GN1JuSGRTSV9PZkFsUG1XUlUwNFdaREUxWDlfRi1xNkRmcTlKSkd2QnBBUkFMZWVDSVFTakY4bTlIZFZrSUFpTWhFejRGbkNzVWhrZjU4dnR2THNZNFRtSDdsRzhkZHlrMEFadWFiWFMtVFpEak93WXRPWnc?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-26T17:15:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "ATV/UTV/Quads/Motorschlitten: CFMOTO CForce 450 S, EZ 2019 kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "named_vehicle_model",
+    "mixed_scope": false,
+    "companies": [
+      "CFMOTO"
+    ],
     "categories": [
       "Other"
     ],
@@ -406,6 +1361,45 @@
     "score": 0
   },
   {
+    "id": "116d26fcc4820353ce6cfc19",
+    "title": "mxgp 26",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lNzAyLVd1dTk4SXY0dm80ckZOYkM4NjNYOHRsWDhnUlR3UzRLWHlWdWxXdUxEUFZsM2RJQ3JmZ2lwMlZmMnBsZktsY1ZLMVFRUTgzRDRQYw?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T15:13:15+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "mxgp 26"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "2ac50d35a660d237ea656252",
     "title": "Suspeito de feminicídio teria sido visto em UTV na Barra de São Miguel",
     "lang": "pt",
@@ -477,6 +1471,7 @@
     ],
     "query_kinds": [
       "discovery",
+      "event_watch",
       "query_probe"
     ],
     "translations": {
@@ -497,6 +1492,123 @@
       "$59,100"
     ],
     "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "62c8cff22f8022102b5ad09a",
+    "title": "Dodge RAM SRT-10 Quad-Cab",
+    "lang": "nl",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ESU5uazZNYjNheUZTMjlqZGVidGNXbzRCdjR5SlFVUXRQVU5heGduMUdxRUZCd3NHbWxUMUdJS0paTGhDelE1NzZXaGhQUnQ1SzJTQ2szMUQ3SXJxRHhlTGpiV0NtM2ZhNkhPRU10Yw?oc=5",
+    "source": "Autogespot",
+    "published": "2026-12-26T15:00:32+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "NL"
+    ],
+    "source_domain": "www.autogespot.nl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "nl": "Dodge RAM SRT-10 Quad-Cab"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "584c7041d4aeb0f49213aea2",
+    "title": "BILDEXTRA: Full fart när Duvberg samlades i backen",
+    "lang": "sv",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdjgydkZhemg1VFYzQThGVHc0MFJteVVtaldUWGlXLWx5ZHhJZmhHUWx3TzdJbjBDQTEwNVpqbkFwZTJ5NUgzN0h3aDlUM0lBdUJuYVE2ZlVBbm5UUGN2cTJlbGRTcjJyVUt2NDBlUkRIREEyVTRvWW5nRjFsb3Z1eHFGYkE0M3M?oc=5",
+    "source": "Tidningen Härjedalen",
+    "published": "2026-12-26T15:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "SE"
+    ],
+    "source_domain": "www.tidningenharjedalen.se",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "sv": "BILDEXTRA: Full fart när Duvberg samlades i backen"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "c2c2072d60279e7399a7821b",
+    "title": "Sonstige Rasenmäher und Gartenpflegeprodukte: Transportwagerl, mobile Tankstelle für Benzin oder Öl kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmZra0o4b0RLRGt5UC1vNDhneUpNYW83cXJqTDNPeTZhX1U0Y2hSeXhYZUZYUHFXejdyMkdDT3M1ZWoxb3BsMzNVazl2RGZzZ0Itam9rSlIzU0hpSkpyVmI4R2xvNFhjdnZSUkxaQk1ZeS1Tb3lJOU1BbHJIQy1FNFVPdm5aTWhlc05vLUo2aGF3SUR0SW95cmp1QnhMMWswcVlOaXNDcnV0d0x2WlE?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-26T14:48:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Sonstige Rasenmäher und Gartenpflegeprodukte: Transportwagerl, mobile Tankstelle für Benzin oder Öl kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -539,6 +1651,45 @@
     "score": 0
   },
   {
+    "id": "9055fc01eea0ef764644cc34",
+    "title": "Transporter und Motorkarren: Steyr (Plus-Serie) 540 Grünlandausführung kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2ZZLTFZbUx0a1ExalJsRWhQcERjN3B2YXJFeHNYZHcxUWNZUUdkU0ZGRWlKejQ0QVJ4S0cyZThOYzRDRHk1UDdHbUlzWW5md2stVTFGWVZ0al9wOTROeGN0WU91Q3ZmQ01VQllPZ2VWM25DVVhPTzlSR2xyLTR1bEhqYWl1SkhQSy00VmE2clFvbXdUbDdYemFTX2c?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-26T14:16:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Transporter und Motorkarren: Steyr (Plus-Serie) 540 Grünlandausführung kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "e972aee69b0b9fa46eca1ac0",
     "title": "Choosing the Best Dash Cam for Off Road Driving in 2026",
     "lang": "en",
@@ -554,6 +1705,7 @@
     ],
     "source_domain": "www.atv.com",
     "query_regions": [
+      "North America",
       "Unknown"
     ],
     "query_kinds": [
@@ -656,6 +1808,84 @@
     "score": 0
   },
   {
+    "id": "4a46919f886be857d8ae75b3",
+    "title": "The Farmers Guide Christmas farming quiz 2026",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkRnVVZZQVdpMzVuX0p4bEdLZXp1bG16SGtXaklSYklCcUFhZTRINHpJc2s1eHB1M0h4V3c2MzdNVEJndWk5Skd3YXg4YkMwYktXa3hvcWFnTklUVnE1c1RXcGU4QVM1eFVMem5sWGlfY2FOQ2VPUDNmNWJxLVhPUzRPaTZGMHlHTy1xcHdZczMtc1JSbFRwUA?oc=5",
+    "source": "Farmers Guide",
+    "published": "2026-12-26T13:39:10+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "GB"
+    ],
+    "source_domain": "www.farmersguide.co.uk",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "The Farmers Guide Christmas farming quiz 2026"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "GB",
+    "source_country": "GB",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "eac7325161a2ac662f1521fd",
+    "title": "Deutz-Fahr AGROTRON 6190 C-Shift",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkhPRGRERnZKRVhaSWJOQXVTZVRDU0tGMW90SkhGeXE5N0FrZ1Z1amlhZGp3S2lCMjJLZnpHNi1TdldsQnJmc1RwUEJkMldFVVY3U1NVMHpKbFpoaVN4TmVadEYyTlNUWTY5WGdlWUJkVEV5d09XeHBiU01nNE9DWS11clI2QUlOWUNEdzFLV19VTTA?oc=5",
+    "source": "top agrar",
+    "published": "2026-12-26T13:34:09+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DE"
+    ],
+    "source_domain": "www.topagrar.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Deutz-Fahr AGROTRON 6190 C-Shift"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "DE",
+    "source_country": "DE",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "76c7fa8673de5c6eaacb53fa",
     "title": "Josh Allen Gifts Can-Am Defenders to Bills Linemen",
     "lang": "en",
@@ -671,6 +1901,7 @@
     ],
     "source_domain": "dirtwheelsmag.com",
     "query_regions": [
+      "North America",
       "Unknown"
     ],
     "query_kinds": [
@@ -1061,6 +2292,45 @@
     "score": 0
   },
   {
+    "id": "2bcab051b9502c73914be133",
+    "title": "Kjem med kraftig ATV-åtva­ring",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kemZ4Ry1saEJzZzFJOElXblVYelIyRF9YRDNrdkI1YmsxckFQTFU0SFVuQTE2YXY3MVBHMVk5V1NtYWxQbGdiYUEyRjE2eHQzYl9jb1ZKdmNHQ3E4ODFLR1dDUm05ZUlrd2dpNmlLbXc0UjBYaTRtN1ZR?oc=5",
+    "source": "porten.no",
+    "published": "2026-12-26T12:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.porten.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Kjem med kraftig ATV-åtva­ring"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "2ca6cb59fb1ae0b56269e0f7",
     "title": "四款燃油旗舰SUV横评：动力、座舱与全地形，英伦旗舰给出标准答案",
     "lang": "zh",
@@ -1104,6 +2374,95 @@
     "score": 0
   },
   {
+    "id": "3702733ea13de8296f005e91",
+    "title": "Zima nie musi oznaczać motocyklowej nudy. Oto 5 gier motocyklowych na zimowe wieczory",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUUVKQTBJeThFdTZrTEtGaEcwYWNuVlV6d3RzZU81WjBoUnI2eFVtY0JaaTV2OHRHcl94VF9MNncwQ0pDdnNWN0JSaDhMZWpEby02aWpLQjdkSF9Jand6WXgtS0hiTndfdDBuTG5Eck9SVmhfSTBFbzJCWVJrQlFWdHNrZWpLd3N4Zk41bGFCMDIzd0NuNG5mRldWbWZSVUJhWm1rN3JqQnVMTTQ2SVpGYV9zb2cwYjQ5NXc?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T11:57:00+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Zima nie musi oznaczać motocyklowej nudy. Oto 5 gier motocyklowych na zimowe wieczory"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "69f8d33e58bc0697328c5950",
+    "title": "JoyToy Warhammer 40k 1/18 Imperial Fists Primaris Invader ATV Vehicle - 26cm Scale Model",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNjczQ0lxMGtmd1NZZ3MxQ1gzNkRiUzFSSnhVOUR3RTkyTVYtZG1CU3ZONlNOVWd0ZXNLbXJQdjAzbFlKbFJycTRLeW9BQmlEcGFORmxVWF92Y29DOXMwMG9aejBwbi1QNG1PYmlQVVIxekhCV3ZObUw2VTR5WThjbVExZWxaa3ZFaGptUk9aT1FwaF9mOHJuakYzYw?oc=5",
+    "source": "umlconnector.com",
+    "published": "2026-12-26T11:52:38+00:00",
+    "first_seen": "2026-12-27T06:29:34+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AU",
+      "CA",
+      "GB",
+      "IE",
+      "IN",
+      "NZ",
+      "US",
+      "ZA"
+    ],
+    "source_domain": "umlconnector.com",
+    "query_regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Oceania"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "en": "JoyToy Warhammer 40k 1/18 Imperial Fists Primaris Invader ATV Vehicle - 26cm Scale Model"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "9036900b3c97b932d4885b23",
     "title": "Дача / Сад и Огород / МАКС",
     "lang": "ru",
@@ -1128,6 +2487,84 @@
     ],
     "translations": {
       "ru": "Дача / Сад и Огород / МАКС"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "fe258766ca497416ecb3e8a4",
+    "title": "Marc Marquez ostrzega MotoGP. Najwyższa pora spojrzeć na zawodników",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX1BGZ2ZJeGl0RXVZdW50Uzc4b0t5ZTRhQVBYRUtzYWt2Y2tURjRVOGVQZlpuOGFORXJWM0RnUlNXWmVaY25MWlYtUVJvaGExY09Wa0plWmhaaS1vTFZIaGRETHV3Z1NDeDhtZFozOG5PaU1jZDNhcEk3cldYaWQ4VXZvWkdUcDZJMExKeGw4VGN2UEdKSVItZEhJbG0yNXZEVWc?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T11:37:00+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Marc Marquez ostrzega MotoGP. Najwyższa pora spojrzeć na zawodników"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "cc25342ccd8ac9bf125cfe8c",
+    "title": "Így áll a hazai használt autók átlagos ára - nagyot ugrott az összeg, ezek a legnépszerűbb modellek",
+    "lang": "hu",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0RU9qV2VLZEh1bExDUmxQMlJFTnJTeGdOUFBoOXFrY1FoVDAycEp2THVtUHUxYlRLT2t2NTA0elp1bEFUVzRWMjBNOFUtQTVVUHlQNmtraTVtNFN5aUxHa2NReXN6MXF1SFN3bVhNYTEwdVZycGpZ?oc=5",
+    "source": "ATV.hu",
+    "published": "2026-12-26T11:36:00+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "HU"
+    ],
+    "source_domain": "www.atv.hu",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "hu": "Így áll a hazai használt autók átlagos ára - nagyot ugrott az összeg, ezek a legnépszerűbb modellek"
     },
     "source_tier": "general",
     "source_search_edition": null,
@@ -1223,6 +2660,134 @@
     "score": 0
   },
   {
+    "id": "596818ef1da41f7ba773535c",
+    "title": "New Four-Wheeler for Christmas? ALEA Urges Families to Put ATV Safety First",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZm4zWlE1SGpWTXlrODduZFpyaExBUEQtYlhYQ2MzLTltSktheGlZSnFjdE5MbGlnMndXeTZEbm1sbWlxM3k1RUdvUklRMERkWFpuaGNuaGR5QWotcnl0eVNWOHJkdVhqTXJnQzRtS2xReXNSQVJNNmg3ZHB3X2pUb2Vn?oc=5",
+    "source": "weisradio.com",
+    "published": "2026-12-26T11:26:36+00:00",
+    "first_seen": "2026-12-27T06:29:34+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AU",
+      "CA",
+      "GB",
+      "IE",
+      "IN",
+      "NZ",
+      "US",
+      "ZA"
+    ],
+    "source_domain": "weisradio.com",
+    "query_regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Oceania"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "en": "New Four-Wheeler for Christmas? ALEA Urges Families to Put ATV Safety First"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "957a416e6707d18e57c0bcfc",
+    "title": "Kiedy motocykle MotoGP 850 cm3 dorównają litrom? To tylko kwestia czasu",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTlUTUhGeUtDek55Z19abjNpdkxMNGtnXzA5V3VqY3RFcjY1ZjhlWnMtM1BWVUFVblkwRHZHcVJVVkhScE9fS2ZKNFJpTlpkd0xpVlE1TjQ1TllETEd5N3RQMURsUDVRZ2VBbllpOFQ1NjZqTmRQMTQ4bDhhS242MlhFOHBBd2FNcFV3YmN3cmR2bjM0UW5LUC1iSzlGX1J1T29yWTFtaw?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T11:22:00+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Kiedy motocykle MotoGP 850 cm3 dorównają litrom? To tylko kwestia czasu"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "91c6fb53ba4a91c94f417003",
+    "title": "Czy Francesco Bagnaia się odbuduje? Aprilia ma wszystko czego mu potrzeba",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzZTaVNKazd0WVJXZ0ZTV0tTSHhtOXdkSGtNOER0V1JDZFJBbTFlRFMyNWg3M05remN6M3hHbkY4NW83RlNLLU5VdmdYc21JaUNEX1dlRWQ2WTlrNU5COUxPU2JMV0IwMkRud05kWjVYS0NiR1NNZ0lJUEhhMEhzWlp6dWdQWU40LTAwQjZjZnNpZWJvaklSNjh0a3k1MkRqdTE1TDBPbkN5dw?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T11:04:00+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Czy Francesco Bagnaia się odbuduje? Aprilia ma wszystko czego mu potrzeba"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "287836fabc79ce191abe919f",
     "title": "高端燃油车推荐哪款？50万以上销量冠军竟不是BBA旗舰+FAQ",
     "lang": "zh",
@@ -1260,6 +2825,47 @@
       "Product planning",
       "Sales"
     ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "acb0a5e083bac6b5161de5d6",
+    "title": "Vianočný špeciál: Aký bol rok 2026 a aké novinky prídu v roku 2027? 3. diel: Fiat, Honda, Hyundai a Jaguar Land Rover",
+    "lang": "sk",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNelV3X1RvUFFDNEROMU0wM21aa1ROU3VkbzFoeWVNWWpBbmNVazR2WlNlY3VIN0w5aEJDTFJLbUV5OVAxUGZ3d0RnY1lHYWkzQ3hPRmd0aThOWE9iMjZoQmdPTndiZ1N6QmxwRHc5UTNXbFNTMkdXNUpLZUxMZThQV0gwemZZaXdPRTNyci1tYUplWF8tdl9QakxhRzdUUHc?oc=5",
+    "source": "MojElektromobil.sk",
+    "published": "2026-12-26T11:02:23+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "SK"
+    ],
+    "source_domain": "www.mojelektromobil.sk",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "sk": "Vianočný špeciál: Aký bol rok 2026 a aké novinky prídu v roku 2027? 3. diel: Fiat, Honda, Hyundai a Jaguar Land Rover"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Honda"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
@@ -1500,6 +3106,84 @@
     "score": 0
   },
   {
+    "id": "6122bf16db1662f6361e321e",
+    "title": "Ai Ogura jest zadowolony z sezonu 2026, ale czy kolejny rok będzie równie udany?",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVXZqX3BCMHdXajBqV3BLekp1N1Z4X2tjUW1Ka0NoanRDSHNoTXNqbkpGbk52c3g4bV9ncF9sSHZBSWVrZ3dRUVNyY3o4bkdRRndTMkRMZE9QTWdSY0N6akcxMjhZa0Z5bTBieXktcEtkekRCcl9VMmlIUktRODE2M1Q2NlVzLWpWY1NxSlJzUXAxcUVuOXVsTG5jc0tLVFBQNGVuQ1haZEZIM3g2bm9pcU9B?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T10:17:00+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Ai Ogura jest zadowolony z sezonu 2026, ale czy kolejny rok będzie równie udany?"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "c2bfadb52b6c5f5a958d4b84",
+    "title": "Dani Pedrosa zdradza sekret stylu jazdy Marca Marqueza. Wariat czy geniusz?",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHBXblNSZUpwZTZZcVVGQVpsblkwSlhzb1pVb2JncDB6YS1WOHE4M2FCZU9MbUpwWWxjcjVxdW1lNzVqRS03SU5tUmhDLUhnSEpNbXd0SkhVMmNSMTlmR1dyVm9GdWxCLXhEbGd6cVZudmY3NXJ2bHEtT0hVeVJYWGJuSDdOLWFPd05wZHBiOWpoV2JqUHBoeG9rcDluNHBqcHRkNXhKR1EzUXM?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T09:59:00+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Dani Pedrosa zdradza sekret stylu jazdy Marca Marqueza. Wariat czy geniusz?"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "e190b3a8326ff192d2c2bb26",
     "title": "Ubriachi e senza sci sulle piste del Bondone, salgono sul quad e vengono fermati: nei guai due turisti",
     "lang": "it",
@@ -1617,6 +3301,45 @@
     "score": 0
   },
   {
+    "id": "bdf96c8385b2b72f30071f63",
+    "title": "Wiek to tylko liczba. Alvaro Bautista podejmuje nowe wyzwanie",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNenlLcm1MTFRkaHQ3NWlNMUpjelpMcl8xUUVkaWpMNklMVlN1bVE5SEFIdWZlT3d4Q0diZXA4VTNTMzN3dlBZT3QzVG9vY2xjRlFQeE4wM0FwUEUxUDRHa2RfTHh1bU9FcEVYNkNEazktMk1WMVQzejBKOF9ERFBVam1RLWVteWlVZmxrZElYYlZsUGt2UjhwMHln?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T09:31:00+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Wiek to tylko liczba. Alvaro Bautista podejmuje nowe wyzwanie"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "230a6ad70f24ccfcbe5af3b1",
     "title": "【视频】享界G9能否追上问界M9销量？",
     "lang": "zh",
@@ -1660,6 +3383,46 @@
     "score": 0
   },
   {
+    "id": "7505cb13db436c74b668837f",
+    "title": "Деды Морозы на квадроциклах поздравили тюменцев с наступающим праздником -Новости Сургута",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWExvMDcwQzVhLVpjcVdNQm1fanZEejRZVVA5OTlReFA2TV96NGpHcm5KSFFqZ2dVQnpwZXhVbGYwakFXNDQzenF6c0pFZ1M1UmdiN3V4TS0wTG9BWmdwaTVHdk9ZeEVka04xUTlnT2QxUkF4aU42a2N3YXJJbVU4NkkzRHVqbVRLNTItSVVBcmxzZG5lQ0p3TnZJbS1lNzVqcUlUREVxRHdTdw?oc=5",
+    "source": "SiTV.RU",
+    "published": "2026-12-26T09:12:00+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "KZ",
+      "RU"
+    ],
+    "source_domain": "sitv.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "ru": "Деды Морозы на квадроциклах поздравили тюменцев с наступающим праздником -Новости Сургута"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "c1d882889637ae174c8f31a8",
     "title": "限时10.69万起 北汽星钽5X燃油版上市 搭载2.0T+8AT动力",
     "lang": "zh",
@@ -1697,6 +3460,45 @@
       "Product planning",
       "Sales"
     ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "ad15ef378d55bcd1b685fc34",
+    "title": "Bergmechanisierung: Vogel & Noot Jet 1-3 Bandrechen Schwadblech kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeTdDQmZPcU5QX0VyaU95eWNiYjE1RzB0R0lvVjJQYlhpaVgtTjZzcUpCX3JoZm91cGhWTGRIWHBDdkRuU1dyRWZNeEJkTlVrN2ZXQlUtRy1ENmFObHhZN0dIZG0xU0JCT210RFJHME94bld2TnFtdDg3R25KNHZsOWVuR1ZVOThZbjlyWDJqMXhkSV9TLXJjYU9tNmM?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-26T09:05:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Bergmechanisierung: Vogel & Noot Jet 1-3 Bandrechen Schwadblech kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
@@ -1861,6 +3663,127 @@
       "Other"
     ],
     "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "6bacb032f9b04b5c330c6390",
+    "title": "Kompletträder: Hoftraktorreifen kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPeEg3WHV0VFJOYWtUQW1IcXVkSzRQcnI1WnZlZGVJdFJIb09TSHdDdDZ0MHNuSzJDWHNLZmIzY1A0OHZaYjJIY0o3WGZ1d3pvMmRxR1NoUC03cGVwMGVUX1lwYm05VTRPQW4xd0V5R1VSUUxZdWctR1VUNA?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-26T08:33:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Kompletträder: Hoftraktorreifen kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "b4a4f6745c4456c4d6d93996",
+    "title": "冰雪微笑曲线｜一片冰雪串起一条链，吉林让“冷资源”奔涌“热动能”",
+    "lang": "zh",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZThnWkdkSURraWxsV0U2QXB4NGhUVHl0emNUdUQ3Wk5FUVpfLXNIM3pIN2k2RVJUYnZwb1hVSURpVHJRNFp1c3RyaEs0UjQ0d3Ywb1NaX2VQOTRLaHQyTzhmc3BORUVCRkNhTldsSGh2MGU0QU9wMmh3RDhPSk5QNU5rN2dTZw?oc=5",
+    "source": "微博",
+    "published": "2026-12-26T08:24:08+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CN"
+    ],
+    "source_domain": "weibo.com",
+    "query_regions": [
+      "China"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "zh": "冰雪微笑曲线｜一片冰雪串起一条链，吉林让“冷资源”奔涌“热动能”"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "878ce404bfc4d416dea7d155",
+    "title": "Video: VIDEO: Noul BMW M3 electric, pus la încercare împotriva unui M4 GT4 EVO",
+    "lang": "ro",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlhtQl9NekpRY0hGZFJCVkc2NVk2ZVhOdDZ3d3VFYlA5b1hCMTdSOHNzUTlDVU5NaFpKaV92d0dEN3M1ektfRUVMVVlhcXV4OVF6LVlIY1hfVHI1SEhRZktBeVF5ZmI2eFhEaUVvYzhLSXlxaFlWZTVnZEFqREZ5dHVEZ0N2Q3BpWmwtOXoyX3dZN3Y0bmM4dW1ybjkwakJHcU9GdTJsVHl2SE5Gb0dPenBxczFIYkQtSk04?oc=5",
+    "source": "Automarket",
+    "published": "2026-12-26T08:15:36+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RO"
+    ],
+    "source_domain": "www.automarket.ro",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ro": "Video: VIDEO: Noul BMW M3 electric, pus la încercare împotriva unui M4 GT4 EVO"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RO",
+    "source_country": "RO",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Product"
+    ],
+    "roles": [
+      "Engineering",
+      "Product planning",
+      "Sales"
+    ],
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
@@ -2389,6 +4312,45 @@
     "score": 0
   },
   {
+    "id": "d1eaa2b54c97379040a82c57",
+    "title": "ATV/UTV/Quads/Motorschlitten: Ski-Doo Schneemobil Motorschlitten Alpine 2 kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONF9USzdBM3pQVGxwbkgwb0Vfc0JjamswSnJnc0VNZlFjS2RVdzY1SUlmbG5RbldKREMxOW9DSkMtYUlpa3BRM0k0STBMOEluYW4tYmU3M213dEtBbDJHVGlOSWR3ckNwYXlYbEczMUIwLWdpT0p1VWFNclpMQ01qNE92My1oQ2FHSkRuUjJwMVVsTzhBc0VzSG5ndlpZVzg?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-26T06:55:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "ATV/UTV/Quads/Motorschlitten: Ski-Doo Schneemobil Motorschlitten Alpine 2 kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "7c7caa757858b61ac9a1b672",
     "title": "Профилактическое мероприятие «Снегоход» стартует на Вологодчине 1 января · EIA",
     "lang": "ru",
@@ -2816,7 +4778,8 @@
       "Unknown"
     ],
     "editions": [
-      "CH"
+      "CH",
+      "DE"
     ],
     "source_domain": "www.hoerzu.de",
     "query_regions": [
@@ -3253,6 +5216,127 @@
     "score": 0
   },
   {
+    "id": "2aab5fe08452b8ecf7633e90",
+    "title": "Skutery, 125-tki i minibike Kymco Skuter Kymco Activ 110: zdjęcia użytkowników",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQjU2aWIzZFZwZzR4bkRMQml3a1JGUXJ6Y29tRnE5UktjUjNWWGRndGkzcmYtWjdDWHhxUXVWamRFbTRjX25Gb3JNREhrRWVqbU9HU1RnbTdJbEVzdnd4NFJLanU3Ui1MMWoxb3F4UmQ4a2xZSVlSdW56ODE5TTFURDlQYlJhdVZfc0FSWEQ5dmJPRHFiTTFSUWlJT2VvNS1pTnhlTQ?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T03:01:08+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Skutery, 125-tki i minibike Kymco Skuter Kymco Activ 110: zdjęcia użytkowników"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "KYMCO"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "3c4e279d9b0c85172214d963",
+    "title": "Skutery, 125-tki i minibike Daelim Skuter Daelim NS 125 III: zdjęcia użytkowników",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTnNXcnVGTllTWm1HeGtwSWFmY20zQXJhdzZyM1hvZ0FkakRnbXAtMEY3bXJrTmR6NXFucngzY3VYY2hBQ1hxUHRmdFl5MDVGUmRMbEdLVDJqT2R6TjNIMFd1SEdlZzdsOVJWVXRGMzRWdExjWG9yVF8zTTV6dU94UHdtYWxhSFVmVjBkemxNLXdJdnpWMkFlYllqdzIteUJFZHVEVE9DVHA?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T02:55:34+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Skutery, 125-tki i minibike Daelim Skuter Daelim NS 125 III: zdjęcia użytkowników"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "88aca881dfcf8427d168b5e1",
+    "title": "Skutery, 125-tki i minibike Kymco Skuter Kymco Movie XL 150: zdjęcia użytkowników",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdE41c0J4NUVSOHVoWl9YSWdlVjE1ZlRZcl9xNERSWHpGcHdKeDU1elJBaVk5QUE3V1pCOVUxWU9tU3F1VVZUUDVTeUU0VU5uSUZXbGVCQnBfNnAwSDVxa1B0Q3JuaGt0NFp0QjQ5V3VGQUFGY3JXUEtkMHZhTmczcHlDUE43aUVCV0Yyc1FXRXMzVmlmLWtSR2c4STNneTh1SDBLV1gtbGw?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T02:51:04+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Skutery, 125-tki i minibike Kymco Skuter Kymco Movie XL 150: zdjęcia użytkowników"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "KYMCO"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "9ac41c2726657cbc8b30bef8",
     "title": "Spoke 1",
     "lang": "en",
@@ -3282,6 +5366,47 @@
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "ef9c63c8bea2a30e153776a4",
+    "title": "Skutery, 125-tki i minibike Kymco Skuter Kymco Super 8: zdjęcia użytkowników",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkNsNlRtVE5Rb0FfX2FmcXp3Z0RqaThUX0wzNU5kTXJnUXk0dDF3VVRBQU1lRWFUa09rUmRzY0RGX09TcUxkLU5weldsVDdtc3BZRHlzUFlPdEV4b1ctX3d6Tm5EQXRNLWtybXo4c1psRzRoWjh4ZGRDY3dqN2gyYlF4akxGcnYxdzhZWENSd1ZRNFJiaHpHM2xtWFpIUHBsUEE?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T02:37:57+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Skutery, 125-tki i minibike Kymco Skuter Kymco Super 8: zdjęcia użytkowników"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "KYMCO"
+    ],
     "categories": [
       "Other"
     ],
@@ -3411,6 +5536,90 @@
     "score": 0
   },
   {
+    "id": "05f615cd59ac0ce1d288109b",
+    "title": "Skutery, 125-tki i minibike Peugeot Skuter Peugeot JetForce C-Tech: zdjęcia użytkowników",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSTlmQXc4T25CemdIOHRaUEZnd0ZpcERENjBtbmQ4akFnUUdteVZTSGdmY1lEWl95ZGlrUzRJUG9Cb05WTFFCOTIyN3NJSmY0T2FjcWpUQ3VOelpuNW5GOTZiNHF0eXlzRUNEcXVZWWpMVW83WUZrZjh4M3FvaW4yV0lQQ0FzWXlJODhjR2pJR3IzQ3NISnlSa2ZybU5tWmdUMUtyYUo1eFl3dE1oVk5zU25R?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T02:09:23+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Skutery, 125-tki i minibike Peugeot Skuter Peugeot JetForce C-Tech: zdjęcia użytkowników"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "ff59db5a342115d2d378ac29",
+    "title": "隆鑫通用脱水研报：2027年营收预期增速由6%跃至16%，增量近七成押注无极出口与发动机产能翻倍",
+    "lang": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzMV9mNmF3RlRWdTIwYWwxMDRuWVVjaG5oTzRRNVZmYnlvaklnbkRnYUdTZUtCYm9YXzh1UHY2VXh5OE54N3VQclB4S1hIV0tYSXFlLXZlbGtrLTZiWWk0UXhR?oc=5",
+    "source": "同花顺",
+    "published": "2026-12-26T02:06:51+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CN"
+    ],
+    "source_domain": "stock.10jqka.com.cn",
+    "query_regions": [
+      "China"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "zh": "隆鑫通用脱水研报：2027年营收预期增速由6%跃至16%，增量近七成押注无极出口与发动机产能翻倍"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Company",
+      "Technical"
+    ],
+    "roles": [
+      "Engineering",
+      "Management",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "286fbed6401b8c2cd23c676b",
     "title": "Off road: na ratunek",
     "lang": "pl",
@@ -3532,6 +5741,45 @@
     "score": 0
   },
   {
+    "id": "287fc6a16c72bd92d50e72ab",
+    "title": "Skutery, 125-tki i minibike Qlink Skuter Qlink Pegasus 150: zdjęcia użytkowników",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXItSHBFZVNqX0JQZDNYdVlwMXFvQzdIdWRkT1JpNHVnRkF2UjVlbFJvZElscXAxMHRlNEp3R29YRjJQUmd0NzdoZXNQZlRtc19JWUNPYndmV2RGMVVXMk1YYVJMd1UyME5rYkdHMDNUSVY3VFRlTmdIakxZQW1VYWtOckpUU3Y2NTVXMzVVRklkQ0RJMVBRTFc3X1pNM2lHY3JVcUtKWQ?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T01:09:09+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Skutery, 125-tki i minibike Qlink Skuter Qlink Pegasus 150: zdjęcia użytkowników"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "5c9f550137c88d587dfb025e",
     "title": "В Иванове произошёл серьёзный пожар, а в Вичуге вынесли приговор владельцу квадроцикла",
     "lang": "ru",
@@ -3602,6 +5850,47 @@
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "f6ad6fa970f437405daabfa0",
+    "title": "Skutery, 125-tki i minibike Kymco Skuter Kymco People: zdjęcia użytkowników",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMFVOUEtQZ2hKeVFheUNvV0FqU29nbl9FVnpiMmtYV3pBNXB2SXhxSTdNYTlVV1JaWkNoNlJ2NjFiTTcwNm11NFVSM1V5MXdtWlRqTnBvVTFTajA1WHFydTBjRGZTSGZHV25qTUxQTFBsbUhhZUptUjBCMUpfVy1Xc1NQU1k2Ni1rS3NUT3ZTTjFtRTN3M0NpNWtaeVNiRmhW?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-26T00:39:48+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Skutery, 125-tki i minibike Kymco Skuter Kymco People: zdjęcia użytkowników"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "KYMCO"
+    ],
     "categories": [
       "Other"
     ],
@@ -3836,6 +6125,7 @@
     ],
     "editions": [
       "AT",
+      "CH",
       "DE"
     ],
     "source_domain": "www.tele.at",
@@ -3843,6 +6133,7 @@
       "Europe"
     ],
     "query_kinds": [
+      "discovery",
       "event_watch"
     ],
     "translations": {
@@ -3897,6 +6188,51 @@
       "Other"
     ],
     "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "5c137d92ad5a139d934120e0",
+    "title": "春风动力10倍增长",
+    "lang": "zh",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeGlsQU81LUNic1VkV0J5b29uRFREWEZIOUc5ejlLWEpkcEJOc1dKZDlYc09hNkZncUttcEQzUlZwbDMwVzNQYll4VXlEcUhXVk5yWWFKYkNJZXFvMVFOdnViX1pmSFp2ZHFhZ1AteG1KRHAzeGUxRExCRFRxS2cxZDl0TQ?oc=5",
+    "source": "21财经",
+    "published": "2026-12-25T23:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CN"
+    ],
+    "source_domain": "m.21jingji.com",
+    "query_regions": [
+      "China"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "zh": "春风动力10倍增长"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "CFMOTO"
+    ],
+    "categories": [
+      "Product"
+    ],
+    "roles": [
+      "Engineering",
+      "Product planning",
+      "Sales"
+    ],
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
@@ -4310,6 +6646,89 @@
     "score": 0
   },
   {
+    "id": "95ea2d90e54b3ee9d6d61741",
+    "title": "Foto bike galeria: select » Skutery_125_tki_i_minibike » Suzuki » Skuter » Suzuki_Burgman_400_ABS",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZThlT2NGOFYxZmpaSWxYVWY1aW0zVC1EcUxjanlGOEVnQzM2Q05sNmVSWHJrdEctWWVNYk9POVRMdTZwNkRMdXlpbUd1RjZVLTNvN2JpeHJtaTdfa2VSbGhqbnRuQ2RRTU51Ujl1VEduSFRtVU1zRl9QZm03RGNjOW82bTE1c3pBcHlNWm1mNURyQkNqUkE3SFltSXo2QnFpS3VhUXBhcXB1bGtxSE9F?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-25T20:36:24+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Foto bike galeria: select » Skutery_125_tki_i_minibike » Suzuki » Skuter » Suzuki_Burgman_400_ABS"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Suzuki"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "ebe9dd8bab96a13c0e717353",
+    "title": "Jawa Z 15 socjalistyczna wyscigowka grand prix",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPNWRHbWhsSVVpMWlPTjZ4YTVzdWgyT0hxZjJzNy1vU0RTaW9PN2x2bjZDRlNhX094VFhmaVpqTS1ZbEd1cTJjUzIxbVZRLUVoLUhkcm1QWGJjU3dPdnB3V1NwN29NcFdJVEgzc1A2N0JIY2d0U3BNaGc0OFIyLU1GTkRqRE5kbDl5VFNraHRSNDMta0dDS19XSEJmcy0zZmxOY1JoQjBlYUF0ZkpqaGdoNXprVkhURENIVHNqTjJIbVY4eDl2bjFHYXljbWpsU2pfalNNMGZ1eVg5Uk5nVTR0MkIyT2RFU0MyTjJhV2pfSEp3Tjc1Z1FDWUotUHJ0aW5oWVlxcFNqRVpTWmQzSktRdGlSaDZ4c3hU?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-25T20:35:11+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Jawa Z 15 socjalistyczna wyscigowka grand prix"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Pricing"
+    ],
+    "roles": [
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "5defd2548d6e073e0510bd34",
     "title": "KATEGORIA ZDJĘCIA: YAMAHA YZ 426 F Zdjęcia 1 16 z 18",
     "lang": "pl",
@@ -4340,6 +6759,47 @@
     "mixed_scope": false,
     "companies": [
       "Yamaha"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "e8fc1f1365f8ee72e971e69d",
+    "title": "Zdjęcia: Suzuki Minibike, cross",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcURuaGswVXNmWWFVd3plZkRZOHA0bVdZT2plMWdQQkJOZFFlWGdmV0dGMVR6eFdYaWhYWFVZZFNaMXNLVmtmUEZWT3dNeXhCOEI0YWROV2lZNHY4cG80dE9oMnNyUHc0Y0ZFd2NxOVJIYUM2Rkt6RDdpRzZYNGh2bmhXa1RCZjYwZkdEanhtVjVVT0kzWjFYRDJObw?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-25T19:55:11+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Zdjęcia: Suzuki Minibike, cross"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Suzuki"
     ],
     "categories": [
       "Other"
@@ -4658,6 +7118,130 @@
       "Other"
     ],
     "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "9c4c2866c276bb250baae32e",
+    "title": "Foto bike galeria: select » Skutery_125_tki_i_minibike » CZ",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcjkwZU1ZQmlYZ0hOdi1aSTF0cE53a1luTGFjSWhNYkU1QVRyTzJtUGdWWkxsOUM1akN0aV9nT3pfMU1WLUVBY3BEZlJFd0x2RjlmelBRNzJmcFU2V21aaHBkdGN4UVlLcmhlUGdsaEk3aTZsaUNLdHN1LTNtNnNtNExR?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-25T17:54:46+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Foto bike galeria: select » Skutery_125_tki_i_minibike » CZ"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "445699d7bd7d11f65c5b51cb",
+    "title": "Skutery, 125-tki i minibike MBK: zdjęcia użytkowników",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOS0zWFA4M0RYWDg3SHRORTFpRkFNT3hoZ3JOLThmU3R3cWstR3ctLW9VYW41LXRfZDBmbjFHRVFGeUlab25BMmZLZEpnS0tHVTI3NWRDcXNGaWo3RmdJWGdNMjJjNEZiRkVBazhjOG90Tkw3eXJFbkU4RmlmU0YwY2VfVQ?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-25T17:43:10+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Skutery, 125-tki i minibike MBK: zdjęcia użytkowników"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "3749bf23bf3deba942bd13a9",
+    "title": "POLARIS RZR S 2018 900 EPS 4x4 (UTV) - Tabela FIPE e Preço Atual",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFVnSjB4dVNwUkhVbkMtTWcyQVhQTDA4eTNjQ2lpNTJXY09samM1V1k3R29jU0k2blFyTzk1Ym85VUl6b2dhbGhZOFFTR3h0MmNIZU9BeUNKajlCODFPbEF4dkpJZUt2blh6QUc2eXgtN0NsamtCS3RwdUxCVnc2c19SOXVFNG51Mi1Gc0w0T1BfQ2h0bF9od3BkdEM4T3B0V1QtdA?oc=5",
+    "source": "Autoesporte",
+    "published": "2026-12-25T17:07:23+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR",
+      "PT"
+    ],
+    "source_domain": "autoesporte.globo.com",
+    "query_regions": [
+      "Europe",
+      "Latin America"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "pt": "POLARIS RZR S 2018 900 EPS 4x4 (UTV) - Tabela FIPE e Preço Atual"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "named_vehicle_model",
+    "mixed_scope": false,
+    "companies": [
+      "Polaris"
+    ],
+    "categories": [
+      "Pricing"
+    ],
+    "roles": [
+      "Product planning",
+      "Sales"
+    ],
     "region_basis": "unknown",
     "facts": [],
     "reason": "no_professional_event",
@@ -5099,6 +7683,125 @@
     "score": 0
   },
   {
+    "id": "dbb793b71987f4a38e1da530",
+    "title": "Zdjęcia: sport chief video 1 poster - Indian Super Vintage i Sport R Nowe motocykle z rodziny Chief na 2027 rok",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ0VDWnhGaFlab1F1OHlzQ0RhdVpibEdiQjVXMVlRb2tGTUJEalZfaXY1Um1wYzZPbWpUa2RIdkJJODJVYmplM1dZS3R2anhEbUx3ekxTcXIwSUt6bG9tZlM4cVlCYWhfelVBNEJBMVROaUY2RE1jeTJQd2V0Tm9ZYzctcWhuLUZRajBpQTcxYXd4ajQ2SEgtQXdkWjNsQUdxa0RJMHd1ZjF2c0NmeGZFczRFVEVRVExHSGNZZHQ2WWlacXA3WEhrNW1mWUt3RWFFeHZ5OVFtQ2poOGwxUEhGNWZyR0kwVWQ2ZzFQelpRRUZtcm14bW9FclpZVFhHOWs?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-25T15:14:15+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Asia"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Zdjęcia: sport chief video 1 poster - Indian Super Vintage i Sport R Nowe motocykle z rodziny Chief na 2027 rok"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "title",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "f146c3dc565463dce7ec63e1",
+    "title": "Zdjęcia: chief vintage gallery 1c 1r - Indian Super Vintage i Sport R Nowe motocykle z rodziny Chief na 2027 rok",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdzdOY1p4SllWSUg1UVFGc2xXRU9wWDFyblE2TWJtamFEMnpHTk0xUUNocU1NUWEyUWdtWEozYXV4ekVjaU14ZFdUT1NOWmd2VENhZzZRQmIxc1ZnUnFxd3NsbzJXOTZ4VFZFVHlUcjJMMUwyczBmNVNLUk9xZHZ0eF9wY3d6b1k3dGhObkpUNTAzRWp3QmVmQkNiMHNNaG5SeXhremxXU3pNbVB4QVd1U3Y2VWFOQmJ5QTFxX3hzdGctbFhlQTU4V0h1MjUyM2Zya3RRbEpqeHFFLVZ0RDBDb0gyNlR1WDFvaFF2NzRrQkNfYXFaVjZ0RXh0bUZfLWdB?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-25T15:14:15+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Asia"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Zdjęcia: chief vintage gallery 1c 1r - Indian Super Vintage i Sport R Nowe motocykle z rodziny Chief na 2027 rok"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "title",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "779920599588769fb99e4ee1",
+    "title": "Suzuki hayabusa juri street fighter 2",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPMk41YU9zM2JmVlJLMWpBNnVfSHVKWkcwR2F2U0V4M0pwSlJLWlFSMWRyN1V4dXlFc1luRzBqTS1vZ1Jwd0UxTEFDLWJLMzJ5STF0a2FwRFlfaGlxdWp2ZlNubWYyRG1rbkdGOGxNSnRrcGxmdzRNcXk5cTNXZDZpVENSSDBsLXcwZmY5NGwxaDlZXzhoWEg2RUJyaVN4VFJObHVqeE13aXBjaWc4LWVFbm9BT3VLSnBGc2VOenBqRU9aMHlfanFuZ29UQ2dnbVZlMXBaQm1Za2xVXy1mZWxGV1QzUDk0Q3M0MU1xYVFyZWV6VEtnVnlOMEltMDh2Z1RIMVFsUnRDeWJEcTg1UU1n?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-25T15:06:13+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Suzuki hayabusa juri street fighter 2"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Suzuki"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "ffce286644d9e6b541b73974",
     "title": "Suzuki hayabusa juri street fighter 3",
     "lang": "pl",
@@ -5242,6 +7945,45 @@
     ],
     "translations": {
       "pt": "Academia de boxe em Manaus faz mural de grafite em homenagem a empresário morto em acidente com UTV em Roraima"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "incident_or_out_of_scope",
+    "score": 0
+  },
+  {
+    "id": "d00602050d4ea2ad694e3403",
+    "title": "Academia de boxe de Manaus faz grafite em homenagem a empresário morto em acidente com UTV",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTE5jbnQ2bTB3aTBua2FVRlc5b3hyTGtBVW0zaG55WTJYNnZ2QWtWQnZLUEp0dzFLSzcxTWktTkxPM0xBTmhYRUhBakJsdWtwWVVlNDVvMUdmZjdyeUZOMUtXM3JycURDWkpYMWhPejA4aS16VXN5MnhZcHNhamZRWVZIalhzazQ4a21fRG15T2JVQWtYSlBwMjdhU3YtSnZsYW1CX2dmc3BsRlM1d2w3X0t1SU1teG95cmxCN056TFh1STNYZ2hDN2RERndNTjQyUlZUalRZQzNTekpt0gHrAUFVX3lxTE1qY2huY0xzSG1tRDV5RVF0SFBCcHU3ZWRsWE9Ielc5YTVYQXpWZDdZZTdtZ1dCRk9yanN1Nk4xWDlnV2NHOVc2a2xYSjBza0FtNFV1THJSLUtRNjI4Q29ldVU2NlA3Ul9XRW15OG1KZEl1cEVaQURSSnlRZTVLMEdFbk91NHpEWFdkTnNRaV9RQTlMTTEzYlhRdGpISEpRQW9KTjM3THlqUTlYdzhaSG0xS3lTQWI4bWZlSjJ0d2dRempFb0pYR0ppZzF4N0lIME81eUc0NjBZakFvSHF5WFlQcndVeWV2cjZjSnc?oc=5",
+    "source": "G1",
+    "published": "2026-12-25T14:37:37+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "g1.globo.com",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "marketing"
+    ],
+    "translations": {
+      "pt": "Academia de boxe de Manaus faz grafite em homenagem a empresário morto em acidente com UTV"
     },
     "source_tier": "general",
     "source_search_edition": null,
@@ -6358,6 +9100,45 @@
     "score": 0
   },
   {
+    "id": "c78b558df954115c2fbdca75",
+    "title": "Standard Traktoren: Steyr 8055 kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFMVZyNkx6QkJrRXduOU92UWxwZE5UdmJMNk91UklWUGF4bDhlMUMwTV9oSmFqQThxc09Mdy1JLWY1TGRyUHdsUW1EdkV3clI1cDdGWXo4VTVwM0xRNi1HTDdSZGRNQkx0N2NqOFktMWZuQkU?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-25T12:05:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Standard Traktoren: Steyr 8055 kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "5dda81bf66c3729cf6257055",
     "title": "Suzuki GSF 650 SA Bandit ABS, A2 35 kW",
     "lang": "cs",
@@ -7231,6 +10012,45 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "f5b0c080498f53c7610ea5a4",
+    "title": "Forstkräne: Forstkran Nokka HK 4170 H mit Bedienanhänger kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmRSaXB3bzlVQlRNVkp1TmJobTZpX3pOcDZkYnhaZjZkSUdtaklUZ0VRbWx0ZzZoZlNqdkdsYllKSVp5Njlsdm04TlVHTHZ6Y1NXVVdmQUl4OENLZ0FMLXNPR1Ytc3RMcVVXaFgzSGRnRDA2T2x4QTVvUWZYaWR2cVRhUjlyZVBWR2NDWXY4QUlxbmNyanRqbTlWX01ONnFTUVE?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-25T09:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Forstkräne: Forstkran Nokka HK 4170 H mit Bedienanhänger kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -8685,6 +11505,123 @@
     "score": 0
   },
   {
+    "id": "2e33d01928fd3bff58c70f97",
+    "title": "Antonio Carraro TTR 8400, 2004 Baujahr",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91UGFfOFg1bTZNdnd0alBKZ3RtZHBuY2lCLVdwV0c3dng5RWxqNXNzazRSRnBCbjJvS3BpcHpvdXBZa3R3TzVzZlhEcXN3OFA2LXQwWXBSVzg3MjdNVzR5T3FCbkdLQ2ZKR1EtM0JNUjhVUQ?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-25T05:26:55+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Antonio Carraro TTR 8400, 2004 Baujahr"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "a24078e22a51af46d32c7f32",
+    "title": "KTM 390 Duke model 2024 dane techniczne",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVRQYlVvdHlLZFNGdWFFUEJjY0loZl84bmNJTzhUSDE4YmRrOWxfTkpodUVCQmpNYWQ5dWFNZjhOWllEXzNYSHd2M1k5R09MeWY3bERxa1FCSExxZkNMM3g1NmE1QnJMVkw5X1hfVTN1eVFIZXVjZWQ4a0JiNGFiT2tn?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-25T05:24:50+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "KTM 390 Duke model 2024 dane techniczne"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "7bde68b31e111154640fe4f9",
+    "title": "KTM 390 Duke model 2026 dane techniczne",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNHFxdm54QmM3c2duLXBzZUtMSnByWFEzSDNEVlFMbTNaM3EzclFkdlRDX0lOei1rLVhzckZwaEJGRDc4aHZfak51TWFpejV5Tm1vTVhlc2pFVVQzRTRQRkNDdE53NnBYbVNENm5UYldhekhNUHlrUTQweEUzNWVFNDhB?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-25T05:24:50+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "KTM 390 Duke model 2026 dane techniczne"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "c2efd7da9116e7810801953b",
     "title": "Fliegl TDK 200 FOX",
     "lang": "de",
@@ -8958,6 +11895,84 @@
     "score": 0
   },
   {
+    "id": "6d37bffc479ab8bc14c9ea12",
+    "title": "Mein Gemeindebau - Österreich (Dokumentation): Donnerstag, 07.01., 20:15, ATV",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1ZQY2tDdXhoaDhuWm1WMFN1ZUFzREJ3bTFtVkEwWEVaU0xyWW91emhvN0JWSWZuTVFFd3VEZHU1ZUlxdFc2emR5a3Y5eGJOYlR0NFVRVXZmZlIyVGMwUEZvV1BEVWpNZ1A4SVE5Z3BQR3dUakYyZlZQeXpvWlg5WUNn?oc=5",
+    "source": "tele.at",
+    "published": "2026-12-25T04:16:06+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CH"
+    ],
+    "source_domain": "www.tele.at",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "de": "Mein Gemeindebau - Österreich (Dokumentation): Donnerstag, 07.01., 20:15, ATV"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "3ab049ba830bb53cd79561e3",
+    "title": "Mein Gemeindebau - Österreich (Dokumentation): Donnerstag, 07.01., 21:20, ATV",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0JxNldldThjV3VUNEhOUXdpQU5rYTZFd0ZtUlRQZHZuRkxQd2VfZmZJSTRBLW1hYlBjcTlaYUl1ZU42N09rUW1RdW9iUFNqNklSQmh2QUNfdFRvU3hGZXJHSmk1Y1BOQ2VJcENUUnRSTVVBMEQ4YmVuMDJfam9TREl3?oc=5",
+    "source": "tele.at",
+    "published": "2026-12-25T04:14:30+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CH"
+    ],
+    "source_domain": "www.tele.at",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "de": "Mein Gemeindebau - Österreich (Dokumentation): Donnerstag, 07.01., 21:20, ATV"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "0f0584275a9a04438b71e687",
     "title": "Kaksi enoani kaatui joulun alla – silti juhla saapui surun keskelle",
     "lang": "fi",
@@ -9212,6 +12227,7 @@
       "Europe"
     ],
     "query_kinds": [
+      "discovery",
       "event_watch",
       "query_probe"
     ],
@@ -11266,7 +14282,8 @@
       "Latin America"
     ],
     "query_kinds": [
-      "event_watch"
+      "event_watch",
+      "marketing"
     ],
     "translations": {
       "pt": "Motorista de UTV que atropelou empresário em praia tem prisão mantida"
@@ -11563,6 +14580,56 @@
     "score": 0
   },
   {
+    "id": "3245fa9807f64929b0768c98",
+    "title": "Sharmax Force 1100 First Ride Review",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEZoekVDYlJWeFdsU1NZQlN2a0w3ekx6akNPakNYWEFPTHdnU1ZSMlNnaXZqa3hVak9IN01PcTJNWFk4NVhxX2hQTGZtcmJnb3lSTi1ycUIyaVNVLWdrbllTV28teHNKZ0Z4YXlzbTFrRjNRazhTS2VHNG1nRGVzSzMwNTlLMnV3MFdtRV9YU3ZsS1VCaGpZcEl6YTFVbUxBTkdOVA?oc=5",
+    "source": "Yahoo Autos",
+    "published": "2026-12-24T22:09:00+00:00",
+    "first_seen": "2026-12-27T06:29:34+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AU",
+      "CA",
+      "GB",
+      "IE",
+      "IN",
+      "NZ",
+      "US",
+      "ZA"
+    ],
+    "source_domain": "autos.yahoo.com",
+    "query_regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Oceania"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "en": "Sharmax Force 1100 First Ride Review"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "be19230d9039d35f3392b41e",
     "title": "Benda Motorcycles LFC 700 usato",
     "lang": "it",
@@ -11635,6 +14702,45 @@
     "companies": [
       "Kawasaki"
     ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "f8010fa187ee103e9ce177b6",
+    "title": "Komentarz do: Jawa 15 Z. Socjalistyczna wyścigówka z lat 50. Łoiła skórę...",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRGJWOUZtRnRpUEE5RlJLNC1iYnJmejNDaUQyQWhJZ3Z0UmphYlo3ZC10dUlQZTFGWkZWcHh4N0FOVWJjektGX0JqS0lGY3A1SUhLODJLSVNpSG1rR1NGeTdsc29sTWRhaTVsTTlGeDViUmxRUF91OGptZlhyWi1pTDF2aHc3TjJ1VUlVUTBfZw?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-24T21:52:53+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Komentarz do: Jawa 15 Z. Socjalistyczna wyścigówka z lat 50. Łoiła skórę..."
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
     "categories": [
       "Other"
     ],
@@ -11929,6 +15035,45 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "664fe85126d79735d9ffdd07",
+    "title": "Suspeito de matar empresário com UTV postava vídeos fazendo cavalo de pau em Boa Vista",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUmhQb1MyRU02Qm1qdnYxRnFkUnRKcmtIb0dVSkFTRWF0RlFNSHBlRTYxVVA5cENlRXdOUjBJZlJoWFM2c3dISlRUamVubnZQWldKYUFsZGpnX01IV01CZXNLWXJXeVdyTndFWDk3T0p4RFR2VFRZdkVGcnJMMmpMdENGcERsOEhKMVhiNk84a00wS05KWDR1aTFvYXQ5cTRydkhIQ1YxOE04VHVYTjNiZjJaX3NKYW5yaWh6TmRQXzJNMDNJTUswWkxNQV82RVJSOTlJZDd30gHkAUFVX3lxTE1ERXZOUlVhQm1fQzl6UzVkZGF4SVV5WGlLVjVQOW03R3luM0lQeHphVVRiaHBYeDhpM0d3NVF0dEZaUUV3R2JtUHgtcmxWZl8yRnc1M3cwbU1JWENrdlZIWTdtZnZXejYyenFWNFhBTjNSeEZlS3RCcHBmWTJIYmNJMkY4WWluXzUyeGFVN1NxaXZHckNBTWJielVPbWRPQW9xbkh6b2YwdzZ0ZWE5YzZaQm40YUYyNkVXOVYyUFNWQzdNQk8zdVlqQy0xcjlHdWhERlNtVU9mZVlsVGNYdU1xSmFLeQ?oc=5",
+    "source": "G1",
+    "published": "2026-12-24T20:52:01+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "g1.globo.com",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "marketing"
+    ],
+    "translations": {
+      "pt": "Suspeito de matar empresário com UTV postava vídeos fazendo cavalo de pau em Boa Vista"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
     "score": 0
   },
   {
@@ -12279,6 +15424,45 @@
     "source_tier": "general",
     "source_search_edition": null,
     "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "9dd2e5edc52b1f5ccf526eb2",
+    "title": "hipersport",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VeHYzaHRtQ3JudlRvOTJqNDVHUEJsZjRRcnpmQkg3SzhsWE9xd0JiSmFZalNPTTA1WnFsbkYyaTlFSk1Zc0JuMFFfOWhnVm9PYUtvN0I4aVhtNGc?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-24T19:11:06+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "hipersport"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
@@ -12813,6 +15997,47 @@
     "score": 0
   },
   {
+    "id": "590550a4f1610455069c5c8a",
+    "title": "Visa Manaus inspeciona 30 supermercados na operação Natal com Saúde e não apreende produtos",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oZUVMbndDTGtJcll0TnlZTi1Yc1laUklrUVVGOUVfMEsxVXA4YXlnbkFJejZ2UVYwd0hfRFc0WWhJZFhNY0lwVDNrVVNTTkgxc2VlN3FLQWMweUdUSk5VTlVld3FlWU1kcEdaSnhXNlBtb0FxaXhYY0xKeWY?oc=5",
+    "source": "O Chefão da Notícia",
+    "published": "2026-12-24T17:10:00+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR",
+      "PT"
+    ],
+    "source_domain": "ochefaodanoticia.com.br",
+    "query_regions": [
+      "Europe",
+      "Latin America"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "pt": "Visa Manaus inspeciona 30 supermercados na operação Natal com Saúde e não apreende produtos"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "87da0254506b7359ced0511a",
     "title": "البنوك الكندية في مرمى مخاطر الذكاء الاصطناعي.. فما مصيرها؟",
     "lang": "ar",
@@ -12863,11 +16088,13 @@
       "Unknown"
     ],
     "editions": [
+      "BR",
       "PT"
     ],
     "source_domain": "g1.globo.com",
     "query_regions": [
-      "Europe"
+      "Europe",
+      "Latin America"
     ],
     "query_kinds": [
       "discovery"
@@ -13684,6 +16911,49 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "ca201e081572f6e8e6f130ea",
+    "title": "YFM450R 70th Anniversary Edition | Crossimönkijä | 450cc | 2026 | Yamaha Motor",
+    "lang": "fi",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON2NibC12RkhtekV5X2dtQjJ0bjNaY1kzc0llZ25NSk0yaENjQW92UkhyY0pGVzhBUVhUcmp5YjVaMFZ6NVlYczh6d3JfYnpsdHlobURSelhfbW9BWUsyREtSeEZ4SzVCcDE4STJJWVVNeDY0OTBWMTVVcVYtRUo0Z0lHY3FzdGxBUWR6VVU5eExxYVVmWDBCc0VENDBQbTU5VS1PRU9Wb09vQQ?oc=5",
+    "source": "Yamaha Motor Europe",
+    "published": "2026-12-24T15:31:39+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "FI"
+    ],
+    "source_domain": "www.yamaha-motor.eu",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "fi": "YFM450R 70th Anniversary Edition | Crossimönkijä | 450cc | 2026 | Yamaha Motor"
+    },
+    "source_tier": "official",
+    "source_search_edition": "DE",
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Yamaha"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [
+      "450cc"
+    ],
+    "reason": "no_professional_event",
     "score": 0
   },
   {
@@ -15043,6 +18313,47 @@
     "score": 0
   },
   {
+    "id": "a251758de1227017480b51c7",
+    "title": "ATV Aktuell (Nachrichten): Montag, 04.01., 17:20, ATV",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHOXNVTk5ZeXFKWngtbWJ3WEd0S1VTOWZKaXZmdkhXajNKU3NqdklkZjAzR1plbWU0Zm1qeF9pel9BeDhsQTN3UlNQVmdCNkh2WXFxaE5sdGNjOExUbGQyWVMtYTN2UTNYaEIxTA?oc=5",
+    "source": "tele.at",
+    "published": "2026-12-24T12:56:31+00:00",
+    "first_seen": "2026-12-27T06:29:35+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT",
+      "CH",
+      "DE"
+    ],
+    "source_domain": "www.tele.at",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "de": "ATV Aktuell (Nachrichten): Montag, 04.01., 17:20, ATV"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "f6045b6f67bde2b49fe9d68e",
     "title": "北汽星钽5X燃油版10.69万起，2.0T+8AT配博格华纳四驱",
     "lang": "zh",
@@ -16091,6 +19402,46 @@
     "source_tier": "data",
     "source_search_edition": "GB",
     "source_country": "GB",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "8160c060d69ed1065d603f88",
+    "title": "Новогодний фест KUBRACING × МЕГА Адыгея-Кубань",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUowekpUNG9jWktGaVB5TDRWM1lvZWlPeEZYNjVNQ3E0TEhpQ1doNDVFUGJZMUNhVlFSRm9UQU04RjAwY0tvcmFacHpEUXlhWFA5SE03ajBmOWwybjEwekV4d3VmQnJIMi1OVDBIaHN1b1hZdTVrQVZzclVtaGxlUEEwbWY?oc=5",
+    "source": "Журнал МОТО",
+    "published": "2026-12-24T11:03:23+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "KZ",
+      "RU"
+    ],
+    "source_domain": "moto-magazine.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "ru": "Новогодний фест KUBRACING × МЕГА Адыгея-Кубань"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
@@ -18528,6 +21879,45 @@
     "score": 0
   },
   {
+    "id": "34118b0f2f96e0f42e0d9199",
+    "title": "KTM 790 Adventure model 2022 dane techniczne",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMzV6blAwdVZaVkRPaldrUHhnby10dGoyME5QajhVZzhtOXZTMy1LRTUzOVl6YjFhX3hqdGxXLUhPRmExeGtJZmM5UXBOdUxELXVMM21FeF9FSzRWbjJHdDRUU0R5S0ZUSm13VVdfMGVGZi01blQzeUNRRnZ5NGF3d3czSXV0ZTN2?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-24T07:04:59+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "KTM 790 Adventure model 2022 dane techniczne"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "5a0b1e9db6afa1a8694452c3",
     "title": "Angola’s Motorcycle Market surpassed 100,000 annual registrations for the first time in 2025",
     "lang": "en",
@@ -19790,6 +23180,45 @@
     ],
     "translations": {
       "pl": "Ozone Urban"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "fc1512ac90702f8d2f8ab844",
+    "title": "Modeka Bunbury Lady",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SQUVJaV9XazRkak5yOUNXQjlVcDh2WGFBLVh0T0liOUxRSXVQYlNwdGp1a3NRTmNEazJIRzdzTWpsa2lMN2UzMmxfTjVBZHYwRzBwRm1FY0JPWlJNVUc1aUZUMA?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-24T05:26:59+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Modeka Bunbury Lady"
     },
     "source_tier": "trade",
     "source_search_edition": "PL",
@@ -21351,6 +24780,45 @@
     "score": 0
   },
   {
+    "id": "08f3dba18ec4cf54c72adec3",
+    "title": "Oregon Dunes Court Order Requires Sunset Riding Curfew and 518 Acres of OHV Closures",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95Y1ZjSWc3Yk1LMmtBdGh4MFg3UnZvcU1veUhMaFAzSTZhN1NHOEVwQWQ1cU1ORVFUV19UdXNXQjZIb05kSkMwbWpQTGhqMy1INFJUSmZlUlBZSHFEU3l5TDZlQ0I1SGdXOF92bzBn?oc=5",
+    "source": "UTV Guide",
+    "published": "2026-12-24T02:58:51+00:00",
+    "first_seen": "2026-12-27T06:29:41+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AU"
+    ],
+    "source_domain": "utvguide.net",
+    "query_regions": [
+      "Oceania"
+    ],
+    "query_kinds": [
+      "event_watch"
+    ],
+    "translations": {
+      "en": "Oregon Dunes Court Order Requires Sunset Riding Curfew and 518 Acres of OHV Closures"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "68ee67713af8ce1fceed24b7",
     "title": "Furygan Tonik D3O",
     "lang": "pl",
@@ -21416,6 +24884,45 @@
     "source_tier": "general",
     "source_search_edition": null,
     "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "e8d9809717e32f734659727f",
+    "title": "Triumph America model 2016 - dane techniczne",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSHo2UnFnM04xR2RpbzJCb2cyTWd2eE12UTVxOEYyWHh1cGM5LWVDT2ZGYjFRWl9PUHhUUXVuaWxnWmw5Q1pUZzU3Zks5RG9MaUpaVHBxNWg5dlY2UVg0TjZhaTUyX2p0bDJsd3diQWhKR1FNSF8wa2R6djVIU2hFZEFfNVRpZw?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-24T02:50:48+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Triumph America model 2016 - dane techniczne"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
@@ -22340,6 +25847,45 @@
     },
     "source_tier": "official",
     "source_search_edition": "DE",
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "d65d8028f61aae34181bea1a",
+    "title": "12V 18AH Sealed AGM Battery for Snowmobiles, Part 4013045",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ3VnNGlRN2NscWFkMU5Md0puZ1RfcnI1dmJKQk1hVXhkc1pWRk9rWFBhdXJvZTJOVlZXNFBiNFNZVy1aQTdveGpsa2tIYXZWbUxZb1RSS1g5WlpydG5qckJVQjJlckdyNlpTZ2NIZnh2RVIx?oc=5",
+    "source": "Polaris",
+    "published": "2026-12-24T00:14:58+00:00",
+    "first_seen": "2026-12-27T06:29:33+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "US"
+    ],
+    "source_domain": "www.polaris.com",
+    "query_regions": [
+      "Unknown"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "12V 18AH Sealed AGM Battery for Snowmobiles, Part 4013045"
+    },
+    "source_tier": "official",
+    "source_search_edition": "US",
     "source_country": null,
     "scope_basis": "headline_terms",
     "mixed_scope": false,
@@ -23340,6 +26886,47 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "e3bc3af999bb178153b644ac",
+    "title": "Motocykle: Polaris General 1000",
+    "lang": "pl",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HY0pEckNISjIyamdBa2xhb3ZOaXJEMXJtS3F5Tkdwb005QlFDbE5udnRJOWdRTFppcExoYXhMVlNCZ0ZBenJ2Yldhc0FaTFRUdmFJMHJEYWFPY2FTWGNCSF92UXJFc2Nh?oc=5",
+    "source": "Ścigacz.pl",
+    "published": "2026-12-23T23:27:14+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PL"
+    ],
+    "source_domain": "www.scigacz.pl",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pl": "Motocykle: Polaris General 1000"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "PL",
+    "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Polaris"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -26022,6 +29609,45 @@
     "score": 0
   },
   {
+    "id": "0fba074e1918e844b8de55a9",
+    "title": "The surprisingly short history of pigs-in-blankets",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVHotaG5MdmNLZ3h6SmhaVDQ0UHMxZzFLemFpb2YxelRGU25Za1phU1dtWU80R0lCMlN6blRtODlneTFsNVRxbWZUcFBDanNjcnI3WGxqMXh1M0VVcjQtdldaTENCX1hIaTJ0cW8xV2RzbEZ5NklFTGlLd3ZDb2hHQTJsWl9wOE9tWlFGejVWRVpUQ2ltYTRZdk5PVThPbHdJanJ3WA?oc=5",
+    "source": "Farmers Guide",
+    "published": "2026-12-23T17:19:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "GB"
+    ],
+    "source_domain": "www.farmersguide.co.uk",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "The surprisingly short history of pigs-in-blankets"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "GB",
+    "source_country": "GB",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "4e5ecf7d70c06e5e49a142d3",
     "title": "Norton brings on former Ducati CEO to lead brand into its next phase",
     "lang": "en",
@@ -27096,6 +30722,45 @@
     "score": 0
   },
   {
+    "id": "27e285ee9b22ce1963e3033e",
+    "title": "五一去云南哪玩？东川泥石流越野赛热血开启",
+    "lang": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ldlI1Zm55bjlzd2dsdWVqRG5KTnVVSV9ZWVcweWpVUmlLUnp2ZUxfeHVwaVJoajN2TGg3WWlsTGtkYjAtLVlKVk9oTF9nN3U1UjlmNjlSeVU5YkxEaVE?oc=5",
+    "source": "汽车之家",
+    "published": "2026-12-23T16:03:04+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CN"
+    ],
+    "source_domain": "chejiahao.m.autohome.com.cn",
+    "query_regions": [
+      "China"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "zh": "五一去云南哪玩？东川泥石流越野赛热血开启"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "5093d5333c7960b2d43fb80c",
     "title": "YTO szykuje nowości na 2027 r. Pięć ciągników od 25 do 95 KM",
     "lang": "pl",
@@ -28076,6 +31741,45 @@
     "companies": [
       "Honda"
     ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "6499e8b4b1b697b5c3797e95",
+    "title": "Funcionamento dos mercados, feiras e outros serviços",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORHlqUVNvRW1qdmRTcWRqa0RqdGZvX2RPdGpXMWRTSDRoMWx1X24yYjJVcnFDZFdOWEwyUTVYUmp6dWlfN2NXRy13WkZxb3FXYldFaXJYbTJlVU1WRnJSNXBMS1VvUTAxVTZHUTlUY0U5X2Iwb2RuVTVaMlJuMEg2X3ljWjVybmpsa29TT3hVZEdMeWh5UkduR3JpYjVsV3hSTWJvWUNDX2Z1TW1fWnpqcS1ueXhLeE85QmVTMTFJVzJfUDdDeEVmOTcyc2NXbFnSAd4BQVVfeXFMTWtxWDh0bXIzM2t2ZXVwM09vN0dnNlI2amdJcldBVEJ5UW5pNkctT01xajgxZUxvWXBYenJ3MzYtZUFtTFpVTTZqMlBOdkVqODJKNy1RcnZXQkJXdkdVMmgzX1pSS082U3p1eWJpVGpGRUEzdEE2VjFlRkd6QU14T2FGeEd6Z044VWFGSndlUEZZanZCVUJ2d1d6MGxpOGxGNFFHZS1ZMURkdkItWkZvRkhSMlduLWZKdHlxemVVZTNwOVRuMTl1dVVtdmdGekl1WDBQLS1DenVfRWVucnJn?oc=5",
+    "source": "G1",
+    "published": "2026-12-23T14:00:07+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PT"
+    ],
+    "source_domain": "g1.globo.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "pt": "Funcionamento dos mercados, feiras e outros serviços"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
     "categories": [
       "Other"
     ],
@@ -30028,6 +33732,45 @@
     "score": 0
   },
   {
+    "id": "58701ffaa9e78b611b5e13fe",
+    "title": "Fendt 620 VARIO POWER PLUS",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUV6MkxPUVVrdVpTOGlVZzRVNXJEU2EzdGRCREN4dzh1d05saW45amtYdWwyRGVKbnN2Smp3UmFjVzRkTlZmbmpsRld5X2VWY1pIQVBnVjVERnR0TE05eC12RTdyWWdZZ0ozamlaVG80YjVtTTU1SlRSZW5Zd3BHa0xGNFJ2ZlAyMWpoQmoxaWZ3Qks2?oc=5",
+    "source": "top agrar",
+    "published": "2026-12-23T11:52:08+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DE"
+    ],
+    "source_domain": "www.topagrar.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Fendt 620 VARIO POWER PLUS"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "DE",
+    "source_country": "DE",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "9cea8867966f08730aa8c581",
     "title": "John Deere 6R 185 AutoTrac Frontlader HE54",
     "lang": "de",
@@ -30552,6 +34295,45 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "61bc93bbfec258a636c8876d",
+    "title": "Schäffer 3650 T, 50 PS, 2021 Baujahr",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBabmRBV1BKX0lickEzM21fTW5UYTYtNWQxU1dIbjVRcGJuQXJwQjZNNUhvVUhQa1NVRldDX0JPeW9ad01HSHdqMWZUYUwwMlNYOFhzenh6SjRRdHVYWlJ1WmxSRTJ5RTQ?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-23T10:38:23+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Schäffer 3650 T, 50 PS, 2021 Baujahr"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -32088,11 +35870,13 @@
       "Unknown"
     ],
     "editions": [
-      "IN"
+      "IN",
+      "US"
     ],
     "source_domain": "www.polaris.com",
     "query_regions": [
-      "Asia"
+      "Asia",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -33570,11 +37354,13 @@
       "Unknown"
     ],
     "editions": [
-      "IN"
+      "IN",
+      "US"
     ],
     "source_domain": "www.polaris.com",
     "query_regions": [
-      "Asia"
+      "Asia",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -40516,6 +44302,45 @@
     "score": 0
   },
   {
+    "id": "2e3e89810fdd2937b7b06bb8",
+    "title": "Dexter: Dexter-Stiere kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1TVNDUmZUYUcyUTBEOGthdFZCdVpFa2w0N2hLa25aSUNZRjdIZjZlT2g3dS1mRXpfYlljVmxHS196V3k1cjl6NW9KZm43R0I5UGNiZ0VKalhtZXpBRkJ1X1dBMkNOeE41MHk1YVdIekpGQVppUWY4?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-22T19:31:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Dexter: Dexter-Stiere kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "6735b1a7b7ca54b2fe40c93d",
     "title": "ŻYCZENIA KIEROWNICTWA KOMENDY POWIATOWEJ POLCJI W SIERADZU Z OKAZJI ŚWIĄT BOŻEGO NARODZENIA",
     "lang": "pl",
@@ -40542,6 +44367,45 @@
     "source_tier": "data",
     "source_search_edition": "PL",
     "source_country": "PL",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "7efa2e1e2e6f5915f2d7b148",
+    "title": "Standard Traktoren: Deutz-Fahr DX 6.11 Agrostar kaufen",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVTJ1amdsQnZwMFNoSU5XdnlUTllVMUN6MC1YYmFwWjZhd0F4VmlZUDVHNUczR1ZSNkVlbHlQUV9MNWVkTnJrSW5GQVVRU2RPbG9fMjVnYnRlelBxc0lnckxwbXM1alp3VTBHNnRCcWVJNkpPVVBnRVA3VmEzRkM1N0s0WlVVellSVUE?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-22T19:22:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Standard Traktoren: Deutz-Fahr DX 6.11 Agrostar kaufen"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
@@ -41429,7 +45293,8 @@
       "Latin America"
     ],
     "query_kinds": [
-      "event_watch"
+      "event_watch",
+      "marketing"
     ],
     "translations": {
       "pt": "EMPRESÁRIO PERNAMBUCANO MORRE APÓS SER ATROPELADO POR UTV EM PRAIA DE RORAIMA"
@@ -45995,6 +49860,45 @@
     "score": 0
   },
   {
+    "id": "e68340cb1b0f35abd5a89caa",
+    "title": "Renewable energy company faces uncertain future as governmental support ends soon",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnZNS0psNUFDcFdtaGd5a2VaMkxoQnVVdGp6UTR4eGU0LW8zalJhaFd1LUVuOGNZQUJTbThQamp2QmFIRWZsRkFmODFsdDFzVWRJdmE0OU1TMXpXdzZFSGZyVVIydy0tZVdUMnladEs5UExOUXBBODFQQWVyUFVJVWR1V2g0Rkd0V3p2TmcwTS12TVdHTVB5NGVoVWpWNkZIeC1hMDZrZEI5Z0lDRktSWlhkcldJcTRrQjBJX0p6OVgwbm9NM2p6aThDQU52UQ?oc=5",
+    "source": "Farmers Guide",
+    "published": "2026-12-22T11:28:37+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "GB"
+    ],
+    "source_domain": "www.farmersguide.co.uk",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Renewable energy company faces uncertain future as governmental support ends soon"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "GB",
+    "source_country": "GB",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "af05d618ddeae30e72ae19c2",
     "title": "一部丰田纪录片，赢的却是极氪？",
     "lang": "zh",
@@ -47123,6 +51027,45 @@
     "score": 0
   },
   {
+    "id": "f82a6c29778e8ad6d82da816",
+    "title": "Etterlyser brøyting av gangbrua: – Den er ikke farbar",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWZFQ3Vva2dkdWhiMUtDRGt5eDFJLV9kWk9hZ0ljbVRSMl92ellXaDFtc1ViTEFOb3NsNmwwdE84LW1hY3dKR1UyVTNwWVpqLTZWZ21KOWF0S1RaYjc0eTFzYjdybWdoU2syZUw4OWdabmhBTGpjYlBINDB1eXBmVkZQLWV1UXBubEhiRkVEUmFXWWpJSkxB?oc=5",
+    "source": "avisa-st.no",
+    "published": "2026-12-22T10:30:00+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.avisa-st.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Etterlyser brøyting av gangbrua: – Den er ikke farbar"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "c43743655fee54cfa8ead1df",
     "title": "Voge R125 si R125S: doua interpretari ale segmentului naked 125 cmc",
     "lang": "ro",
@@ -47901,6 +51844,47 @@
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "7fca6483f2a32c62cb8b0815",
+    "title": "Kubota DSX-W1500 Geospread, 2017 Baujahr",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PZERod3RXMVpPVXVuQ3lPTFJheWw1QXZkTXFmOEFxWElLLV9ZZ0tWQTh3MjN1c21SOVcxQjZfNlVVdmR3ZWxEbk9ydFhDcjM1SDBzX3lZQzhOUTl3dVBpTl9RVHExMGpHNmMtd2Z3YldIUm53?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-22T09:11:02+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Kubota DSX-W1500 Geospread, 2017 Baujahr"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Kubota"
+    ],
     "categories": [
       "Other"
     ],
@@ -49195,13 +53179,25 @@
       "Unknown"
     ],
     "editions": [
-      "US"
+      "AU",
+      "CA",
+      "GB",
+      "IE",
+      "IN",
+      "NZ",
+      "US",
+      "ZA"
     ],
     "source_domain": "www.fox13now.com",
     "query_regions": [
-      "North America"
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Oceania"
     ],
     "query_kinds": [
+      "discovery",
       "query_probe"
     ],
     "translations": {
@@ -49606,6 +53602,45 @@
       "Product planning",
       "Sales"
     ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "0d9fe8874f4b926123c8bea5",
+    "title": "GENERAL Plow System Kits",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wY3gzR0dBd0V2ZGp5ei00cGw1WDdTZGRJdkxSbTY0S2V6S2pXVGd1UzRpNEUyVjNSRl84OVU3dmxrazRnNkFGV2UzNHFWb3cySFg1Z0VVVFN5QjZyMml1azQ4clNIN0ZkejgxbUVxUQ?oc=5",
+    "source": "Polaris Government & Defense",
+    "published": "2026-12-22T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:33+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "US"
+    ],
+    "source_domain": "military.polaris.com",
+    "query_regions": [
+      "Unknown"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "GENERAL Plow System Kits"
+    },
+    "source_tier": "official",
+    "source_search_edition": "US",
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
@@ -51641,6 +55676,51 @@
     ],
     "roles": [],
     "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "62a4243d67e6ec9014b0f27e",
+    "title": "Компания Honda Vietnam впервые занимается дистрибуцией модели X-ADV, цена которой начинается от 369,99 миллионов вьетнамских донгов.",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdjQwZTYwTWlQcXItQnJHMGNmSW9xUk1QcUVlaFVwaE5vaU1wb2N6MXpWc2pmOW9GZFM5OVpiS0hqX3dNNXZ2U0N0UF9nM1JQSS1vdEZCeElMaHZCYXFLRTFCa0p3WWFPcEIxOF9rQVoxZGpjTXE5bnZTTnp2TmR3aWJoZ1oySUltMVkycmVLTm4ySUE?oc=5",
+    "source": "Vietnam.vn",
+    "published": "2026-12-22T04:16:17+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Asia"
+    ],
+    "editions": [
+      "KZ",
+      "RU"
+    ],
+    "source_domain": "www.vietnam.vn",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "ru": "Компания Honda Vietnam впервые занимается дистрибуцией модели X-ADV, цена которой начинается от 369,99 миллионов вьетнамских донгов."
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Honda"
+    ],
+    "categories": [
+      "Pricing"
+    ],
+    "roles": [
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "title",
     "facts": [],
     "reason": "outside_product_scope",
     "score": 0
@@ -54473,6 +58553,8 @@
       "Unknown"
     ],
     "editions": [
+      "CL",
+      "CO",
       "MX"
     ],
     "source_domain": "www.polaris.com",
@@ -63892,6 +67974,45 @@
     "score": 0
   },
   {
+    "id": "f6e1b034a7cc85bd4cb2d186",
+    "title": "Empresário é atropelado por UTV e fica gravemente ferido em Boa Vista",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaERGM2tYWmx3YU8wX205QUYwMUhITWxWV0pHMXdnMU1aZk5kTmU1UDJfdU1Wei1Tb3hmWTNHZ0NMMVFIREM0RlVVOW1KcE9uRmxvWHdURFhRSHhEQjFOS2FWWXFaWDZuZ2FTOFd5UEhhUTF6emYyelBpbGZJM3NtR3pqTmhOT1NVVW12akMzdnZadmtSYWc5VWgwT0ptWXVSdG8zTDVEd19QTnVxNVM2OFBoNFlSRUZpN2F2Q29vWHRUamY3TWdsdGtaR2ZjRVpXdllRLWFnYXBNTkxhWVdCV1o1QdIB8gFBVV95cUxNUUVvR3VzQW12dlRpS0dfc2hFblBRcUxuTzFSSHJzZWE5ODJuNU5lNzBpYzhWSHUzSktsd3RxZEozbjFTVVJGQ3AxVGhWVTEzTkRzaDVvUmppN3cyVThxanU4bmhTVHR5Nkw5N3dGbEVlMU5xSW0yWkhFbjViYWRpMHpRbmN2ODFJRnN2bjBYbTRVbXFjLWtYRXlvNVcyeG1CaExra2VJazR3TnBiek5TUDRvbFg5V2lTRHZQZUJQZm9XY3NoS0RTQndTU1ZpV1VuMGlyS2pxaERlYW1BbHhQcDNRQS1JeU4yY0xtcXZ5N1l1UQ?oc=5",
+    "source": "G1",
+    "published": "2026-12-21T13:38:10+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "g1.globo.com",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "marketing"
+    ],
+    "translations": {
+      "pt": "Empresário é atropelado por UTV e fica gravemente ferido em Boa Vista"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "18bf9fa750e292add1be742e",
     "title": "Смотрите сегодня в выпуске: - Треть от месячной нормы осадков выпала на выходных в Тюмени. Сколько техники и людей задействовано... 2026",
     "lang": "ru",
@@ -66615,6 +70736,45 @@
     "score": 0
   },
   {
+    "id": "b2fc2f3f85f439d1b5f17628",
+    "title": "Fendt 718 Vario Gen6 Profi+ Miettraktor",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTHA3ZkJhTFpIaWlWaEpmV2hrNTQwVmVRSzJoREg4UzYxRzIwM2xzUUtwcHNDTUtHaXVfMkJNR0U0T2FnTU9PeWU5cFhJOEsyRmlYamlDWVM3QV9jRjBFT2dEQjZ5SG9zV3VoQzUwX3JySHV4ZUk3S0RqdUlEVDZhVWZaaVhOYURYSU1PN0dWN1RWeURuZnpJR1NYQ0FxYXNPcGJSdXdmYjQ?oc=5",
+    "source": "top agrar",
+    "published": "2026-12-21T11:17:11+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DE"
+    ],
+    "source_domain": "www.topagrar.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Fendt 718 Vario Gen6 Profi+ Miettraktor"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "DE",
+    "source_country": "DE",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "1740b3d832b51689d4c06f70",
     "title": "Front lh upper swing arm",
     "lang": "en",
@@ -66871,6 +71031,7 @@
     ],
     "editions": [
       "CA",
+      "US",
       "ZA"
     ],
     "source_domain": "www.kalkine.co.in",
@@ -76548,11 +80709,13 @@
       "Unknown"
     ],
     "editions": [
-      "IN"
+      "IN",
+      "US"
     ],
     "source_domain": "www.polaris.com",
     "query_regions": [
-      "Asia"
+      "Asia",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -89949,6 +94112,45 @@
     "score": 0
   },
   {
+    "id": "941d1707002cf4310a81ade5",
+    "title": "Schäffer 3650",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWDc2V2w1RjBTQkZJX25fVzJvazd0Q20xem9GYUI3VTdFZXJFT1VjNUhDSDNkM0RnSEJUSjA4eUVTVTlmQUttSTBBN09Ra0pfN29YN0E5bU5mUGRsUDhyZ0loT0l2X3VBTUs1ZEJHTGFfc1NCVjdDZHBnVi1CTnh6WkE1V3BCTWk2X1NTN2haaERmX216RDExZnRTWFA?oc=5",
+    "source": "top agrar",
+    "published": "2026-12-20T09:03:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DE"
+    ],
+    "source_domain": "www.topagrar.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Schäffer 3650"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "DE",
+    "source_country": "DE",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "5f2efb39bccfd11321a40f07",
     "title": "خبير يدعو إلى بنية تحتية قادرة على التكيف مع المناخ وإدارة أفضل للمياه في باكستان",
     "lang": "ar",
@@ -91016,6 +95218,84 @@
     ],
     "translations": {
       "de": "Massey Ferguson MF 8S.265 DYNA E-POWER EXCLUSI"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "DE",
+    "source_country": "DE",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "b2b594e42fe99e9017f12666",
+    "title": "Fendt 720 VARIO S4",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3Y3RndUVXZ6ZENRdWhYaUI2VTlSaFV1bjRYRDRlV2ZqU0V1MlRVSkdVbjhFekd0Q1JBRnVOZDhOdk1aOUpqNGYwc0xGcHBwNmVLeUVYQk1JVkM0WGV6eFBtVnE4ZXR3M2hSTWRYYUhRcmI5QUtEUl9zc3VxcHA1cy1lc05jWkk?oc=5",
+    "source": "top agrar",
+    "published": "2026-12-20T08:04:45+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DE"
+    ],
+    "source_domain": "www.topagrar.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Fendt 720 VARIO S4"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "DE",
+    "source_country": "DE",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "bfaddbc6a77e22fc066df291",
+    "title": "Valtra T 175 A mit FK und Rüfa",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWnBMM3FBYzVBcHdHZTcxZnFSWFk2WkNvUG1ZX2JYamJNQ3V3VGlnbmV0aUNMVlBIeEpsTUFsdEtCZmlYVlF5X1ZMekV1anlicVk2SkdUZE9wY3g0SFRSSkR4cWtPeWZlTXpjemZsRTh2SElmXy00ZGtaQ1VRNnJoZDhhSDhERkNvSF9vWmFqOUpaby1hWUwzOElkNS1feHI3dmplUXJXSQ?oc=5",
+    "source": "top agrar",
+    "published": "2026-12-20T08:04:45+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DE"
+    ],
+    "source_domain": "www.topagrar.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Valtra T 175 A mit FK und Rüfa"
     },
     "source_tier": "trade",
     "source_search_edition": "DE",
@@ -100714,7 +104994,8 @@
     ],
     "source_domain": "ace.polaris.com",
     "query_regions": [
-      "North America"
+      "North America",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -113014,6 +117295,45 @@
     "score": 0
   },
   {
+    "id": "1a75697ccc9c65c3438725ec",
+    "title": "Cabo de ligação dos punhos aquecidos",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeE5HZjRfYjBOVUZzOXNvZ3ZUWE1TaUZtclFRMU9SNUZMLTdQLVNXSWxfQkFua3U4Wmdaalllc2ZjUHdQbjE5cFdIZDBQeGdoa29qcVFqLTV1YzlYb3lyUXg1dDQwZU5oQmVINzNWa3E4VmxzNWk4UmNHaTEweU95QmZCREJmVnprUm5MRzhXaWRYbnNtMUEzU0dPemdmQXIxNmNObWFZRWViNTRVX1F3ZTk0RTZYdw?oc=5",
+    "source": "Yamaha Motor Europe",
+    "published": "2026-12-19T02:51:13+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "PT"
+    ],
+    "source_domain": "www.yamaha-motor.eu",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "pt": "Cabo de ligação dos punhos aquecidos"
+    },
+    "source_tier": "official",
+    "source_search_edition": "DE",
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "667f0c33f0059b43f0a889cf",
     "title": "G29-E DR2 Non IRS Li",
     "lang": "en",
@@ -119677,6 +123997,49 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "af79eae688d000e2bc1e5edc",
+    "title": "VIDEO: Turul record realizat de Denza Z pe Nurburgring! Cea mai rapidă electrică de serie!",
+    "lang": "ro",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZFBNbUUxaWJUYlVDZndHQXp3QXhSa04xMV9Lb2xXd3hkamp4V2xOZ0RrcXpLS3ZVaGhrOVl1bXZtUy1QSWpNWWRFYldIRHpBYXhaOWY2WkdpN1dLZnA1YXMwZHJVN1NsVEFiM1JOdUtIQ0pGcFN2NDBYMVNZeVU4S2k2amZnVmlqN1h2Y2NXQnFxUm5wbDFmdmdYTGpaQmhiN0ZIeHQyMlhiNEQ0Sk9Jb2kzeE9VMHRpVVZEcVZLaGloOWRfb1pYU1l5WE5HZw?oc=5",
+    "source": "Automarket",
+    "published": "2026-12-18T16:01:46+00:00",
+    "first_seen": "2026-12-27T06:29:39+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RO"
+    ],
+    "source_domain": "www.automarket.ro",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "ro": "VIDEO: Turul record realizat de Denza Z pe Nurburgring! Cea mai rapidă electrică de serie!"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "RO",
+    "source_country": "RO",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Product"
+    ],
+    "roles": [
+      "Engineering",
+      "Product planning",
+      "Sales"
+    ],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -129638,11 +134001,13 @@
       "Unknown"
     ],
     "editions": [
+      "AU",
       "IE"
     ],
     "source_domain": "www.marketsandmarkets.com",
     "query_regions": [
-      "Europe"
+      "Europe",
+      "Oceania"
     ],
     "query_kinds": [
       "event_watch"
@@ -129749,6 +134114,45 @@
       "Sales"
     ],
     "region_basis": "title",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "99f9658649271e97fc18216b",
+    "title": "Mercado de espumantes tem crescido em volume e qualidade na Serra",
+    "lang": "pt",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPelRmdjljNVBpNFN1cG9SZjhIOEVYME5hZy1fdlpfSnpfaXRYQzJTWjFjQVN4RVJtVXViOUhqTWR3Ny1CS2haMHNTaDllOUw4bmptdHlob3BFUzlRRmJuSVlaVVFramNTMUZlSmRsRXRCY3NTdUNrdl9nR1RMenVpUEZacGpfd0VnczBrcml3Qkw5TlVuZWRma0hiazRRbklqTjAwWjVza3h5ZmxMNjVoa3lFRWpYbkZySVZldklIOVluaUNuWk5pMC1fRUxhSXh1WGFFR3phLWd5enBwWmtsdFNlbEtaVjF5SzRTYjd2bWx2SlBXQUhsNy0wblJEQdIBjAJBVV95cUxPTEVUTGFUdlBiV09obTBOMmlHeFhvemUxSEVtY21aNzZFb05tcUZ1RjdxdVVmOHktbjlKeUtZdUd4VnBCMFhQT1NTYThEaXMybnEydjN4RWRoODlTc2RVYVVHVDB3aWdhWVRSM1FoRHFmdTZteDN2WkJGMFg4OGxMazFBaGp5Uk00c0x2NWFSU2cwei1SSWFITExrNm5BaUszcEQyN0h0NW9sMW8zMTA2cVJiOU5UaTQ0ekhLQmFKRlNEdmUxbkpualVndXhmV0U5eFRXdTV3RDRkVkYtaXNEd1BtdHBJdGlLaGNycHNXVXRNVlh5RjhGeEpOcnQ4dElxVk02eE1WQ0RoLWxf?oc=5",
+    "source": "G1",
+    "published": "2026-12-18T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "BR"
+    ],
+    "source_domain": "g1.globo.com",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "pt": "Mercado de espumantes tem crescido em volume e qualidade na Serra"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
     "score": 0
@@ -148635,6 +153039,47 @@
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "dd16451ebeeb13ffbf8b51c8",
+    "title": "tbi bank își extinde prezența pe piața moto printr-un nou parteneriat cu QJMOTOR",
+    "lang": "ro",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ3pOV055NXdaSGh4Vi1oamp2STh3ck5Wd0JWZnJGenhZdFIzQVdBTGpmN1drRkJYT1Bhdm1Nakd6UHRDc1Q2ZXZSV3p6WFNzTlpneXBwX00xanJQVlRpOGh5cDl5N3lBNmN1dVVIaGRaZVFXMkdPM2sxal82VVFYdlVaRWV4cGxRR0pZRjRJMGZkUkJHNlNsQl9fWmMxaXlqTFhJYjB4ZWh0WlBNdUt3?oc=5",
+    "source": "Suceava News Online",
+    "published": "2026-12-17T13:15:28+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "RO"
+    ],
+    "source_domain": "www.svnews.ro",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "ro": "tbi bank își extinde prezența pe piața moto printr-un nou parteneriat cu QJMOTOR"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "QJMOTOR"
+    ],
     "categories": [
       "Other"
     ],
@@ -186415,6 +190860,45 @@
     "score": 0
   },
   {
+    "id": "ddbed82d1d61ea309a0936f2",
+    "title": "Stengte vegen etter ny ulykke",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVy0wMFRmX0xNbEYyS2RXcE9BVDN2Vk1ZcTgwUEZUUVlkVS14UUN0TWNoYUhzSDd1NUlKT3RjejBIMmxmNFlVaEZnM1hJT3dQbkVLX0RvQmRLT0RpRkIyTUY1VmpQbDJEYW8yWWp1UVd5a3dYYktZODExVUwzclB2d0pHakdHRW5wSlE?oc=5",
+    "source": "Østlendingen",
+    "published": "2026-12-16T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.ostlendingen.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Stengte vegen etter ny ulykke"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "678ba518c4458000d79dec0e",
     "title": "Skuteczna akcja sieradzkiej policji! Odzyskano quad, motocykl i jednoślady",
     "lang": "pl",
@@ -215269,6 +219753,45 @@
     "score": 0
   },
   {
+    "id": "ab20cb7579fa828a05b0bea1",
+    "title": "Simulador de crédito FZ VERSIÓN 3.0",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XMnZMdE1tcEdHdUFVaUxkaTYwaHV3RVNOMDR3QTNfWnFlazB2QTNuVU1EeTVDM1RBbkF6TThFT3p3YW16TS1FaU1PRWJwNUJyQkpRWi12Tk5YUXZiUzRncEk3T3I?oc=5",
+    "source": "Incolmotos Yamaha",
+    "published": "2026-12-15T05:26:31+00:00",
+    "first_seen": "2026-12-27T06:29:40+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "CO"
+    ],
+    "source_domain": "www.incolmotos-yamaha.com.co",
+    "query_regions": [
+      "Latin America"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "es": "Simulador de crédito FZ VERSIÓN 3.0"
+    },
+    "source_tier": "official",
+    "source_search_edition": "CO",
+    "source_country": "CO",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "1735043ab6be2674ce3ceb15",
     "title": "Kyte Baby 拉链连体衣 竹纤维 春夏纯色",
     "lang": "zh",
@@ -236268,12 +240791,14 @@
     ],
     "editions": [
       "AU",
-      "IN"
+      "IN",
+      "US"
     ],
     "source_domain": "www.polaris.com",
     "query_regions": [
       "Asia",
-      "Oceania"
+      "Oceania",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -241424,6 +245949,7 @@
     ],
     "source_domain": "www.atv.com",
     "query_regions": [
+      "North America",
       "Unknown"
     ],
     "query_kinds": [
@@ -251017,6 +255543,45 @@
     "score": 0
   },
   {
+    "id": "aa9a40c60fd6f9d4a08803ae",
+    "title": "Trinker Zwillingsräder 270/95R42 zu 34\" - WEIHNACHTSAKTI",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQallVTnlYQTIwWEl3a3NIS0FMZDQ3VGhFTWdXeTAzSXVwY1hZVVd4NjBjQ2NPaFJ6MlZUYVlHeVhobG5qOGprVWZOcHIyRUk0YnpCejI3Q0VsR01MZmRoUEIwRHdMalN2MndMTEd4Yk12RTdkeWNReHNob3NUalpnbDZFc096MUVMZ2V1ZU5JUU81SmVpOEpJa1Bn?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-12T11:05:03+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Trinker Zwillingsräder 270/95R42 zu 34\" - WEIHNACHTSAKTI"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "69ddf762705d698f47faa011",
     "title": "Rapid Swiss, 9 PS, 2018 Baujahr",
     "lang": "de",
@@ -253911,6 +258476,47 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "c9bc99206acc7e5df0ca3b45",
+    "title": "Rovant Teleskoplader 625 PRO – ROVANT | Kubota 75 PS |",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDcyVjk3ajliYUFDS2dJSzFPMjBNWmdrN1RFeXE1bm9yc2JvNlJmZ0liMHRoV25acHdudXdrc2YyX0xCNWI2eWVBOUs3c0FDTEtoUFB2YmFfY2UtTlh6Q0gxQXVpTi1oa0U1cElyMTA4ZGxjblZmUGVOSjJYNjE2VlNaOWVaX3d0MTB2SFRVQlNKdw?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-12T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Rovant Teleskoplader 625 PRO – ROVANT | Kubota 75 PS |"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Kubota"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
     "score": 0
   },
   {
@@ -270260,6 +274866,45 @@
     "score": 0
   },
   {
+    "id": "7f5d8a9bee31d59fdc2bb20f",
+    "title": "Brielmaier 13, 13 PS, 2019 Baujahr",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoY0o0Q3U3blYyaE8wOWxkTzhqcUZrR1hsSy1HZnpBZmN5enhwUk52YUgtRDhUaFFFZEktaVVHSWxmSm13MzZWZmdkbFczM0lGc0ZBZ2tRYWpZanVJdzQtM25CUQ?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-12-11T10:09:52+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Brielmaier 13, 13 PS, 2019 Baujahr"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "85c84cfb383f096f9c53d177",
     "title": "【图】传奇飞行员博格丹珠海航展猛士展台：“空中大师”对话“越野大师",
     "lang": "zh",
@@ -271329,11 +275974,13 @@
       "Unknown"
     ],
     "editions": [
-      "IN"
+      "IN",
+      "US"
     ],
     "source_domain": "www.polaris.com",
     "query_regions": [
-      "Asia"
+      "Asia",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -274417,6 +279064,45 @@
     "source_tier": "general",
     "source_search_edition": null,
     "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "696dbc5b7149d7be8bf30478",
+    "title": "Farmcomp brings practical farming technology to LAMMA 2027",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3lFa2JPTWtZdFQwOXhhSGlkTGlzeDBjeTJDbzV2ckhOb21ybGd2dWdtZ3RIc01NZlYyeTRuZHEyRk4zbnVVdlhscEU3SUJpZVE3MEM0aE9EVWRLcHdBZEQwMzRoM3ltMklCamJnWVRwRmVOOVBpeFBKNGhtaUJ6WkhpemlKN3lkS1ZVSVpCc3EtVXFlTGpHckpNUlAyM0hJTGJB?oc=5",
+    "source": "Farmers Guide",
+    "published": "2026-12-11T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "GB"
+    ],
+    "source_domain": "www.farmersguide.co.uk",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Farmcomp brings practical farming technology to LAMMA 2027"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "GB",
+    "source_country": "GB",
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
@@ -288861,6 +293547,7 @@
       "AU",
       "GB",
       "IN",
+      "US",
       "ZA"
     ],
     "source_domain": "www.polaris.com",
@@ -288868,7 +293555,8 @@
       "Africa",
       "Asia",
       "Europe",
-      "Oceania"
+      "Oceania",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -308816,6 +313504,7 @@
     ],
     "editions": [
       "CL",
+      "CO",
       "MX"
     ],
     "source_domain": "www.polaris.com",
@@ -315171,6 +319860,85 @@
     ],
     "roles": [],
     "region_basis": "title",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "67ff069f78806ff294ab420c",
+    "title": "Жительницу Башкирии оштрафовали на 50 тысяч рублей за покупку сыну квадроцикла",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM1poQTVKYWhyZWR3dUJmczNEdnk3Tng2aVZnVnhLeHdzQU5GZGtsZURoNW5kbXN6N0Zzb3U4NWZRbGE2LUUyVkl6aTRBZlk1M1dxN19lNGNwOTh4ZFdkb3p1d2ViZDBkOF9BUVZfVkVWamJUSDc3VklnUUV2elVsc25YSlM1NExsUmk3d0RDQU80NlNqSWc1VUljeERQSU1qUzNsTHdDSElJakstQVZyYkRHQThFY3RoVTBBX0hXQ3U2TUpyZlVIU2J2eWRhd194SEJmM1ZJWGNwM1U?oc=5",
+    "source": "Октябрьский нефтяник",
+    "published": "2026-12-09T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "KZ",
+      "RU"
+    ],
+    "source_domain": "okt-neft.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "ru": "Жительницу Башкирии оштрафовали на 50 тысяч рублей за покупку сыну квадроцикла"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "7a05801a13b914ae105675c1",
+    "title": "Scottish farmers complete 857-mile charity run from John O’ Groats to Land’s End",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSGs4eDBiSUgtRUdVZUduWnY5eFpoRnpnVUxYbF8wQUNoQ2E1OEJlVEpjaXBjNE5HUmdDUzlYeXdHa25NTFNuQnlkc0dWR0c3XzFEWU1hMEFMNzlFN1dWQVZVM2lNRXZOUV9SV2d4NFU5LU1xQTVxaW1MQWFXS1FDWEVBRi1TXzBQaWduLUREZ0ozTFN2LW5SeGdBeGkyaWtoeTlwMElQY1Q4SDdWelozSnNOcm1Ea2V2ZjR4QWh5SVVSZw?oc=5",
+    "source": "Farmers Guide",
+    "published": "2026-12-09T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "GB"
+    ],
+    "source_domain": "www.farmersguide.co.uk",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Scottish farmers complete 857-mile charity run from John O’ Groats to Land’s End"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "GB",
+    "source_country": "GB",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
     "score": 0
@@ -333192,12 +337960,14 @@
     ],
     "editions": [
       "IE",
+      "US",
       "ZA"
     ],
     "source_domain": "military.polaris.com",
     "query_regions": [
       "Africa",
-      "Europe"
+      "Europe",
+      "Unknown"
     ],
     "query_kinds": [
       "site"
@@ -355830,6 +360600,45 @@
       "Product planning"
     ],
     "region_basis": "title",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "e00ed57a63afd05c83dbba6b",
+    "title": "Syngenta confirms closure of its manufacturing site in Scotland",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSjczYXZDQzdqN0s1WWNlQmNhTk9VNHdTaEczczNBQkY1SmhYV295N2lqdm41WW9zUFlNVS1LbDZkdVZPYjZaMmVLU0xXbzVLdTYxcTdjbnZIYkY1clUyZWVldjRxNURrSDR0alp0NmZhRXdOZXNhWWpaMmhQdl9obHlTRkY3VThHYUUxX29qVTR0X3BxVXBjcVVEdGRuTnNTazVKLUEyMjQ3QXVrOVNN?oc=5",
+    "source": "Farmers Guide",
+    "published": "2026-12-07T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "GB"
+    ],
+    "source_domain": "www.farmersguide.co.uk",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Syngenta confirms closure of its manufacturing site in Scotland"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "GB",
+    "source_country": "GB",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
     "score": 0
@@ -389545,6 +394354,7 @@
     ],
     "editions": [
       "CL",
+      "CO",
       "ES",
       "MX"
     ],
@@ -412953,6 +417763,46 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "eaa6c04dd611b5402486bf7e",
+    "title": "Курянин лишился 225 тысяч рублей при покупке квадроцикла у мошенников · EIA",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLW1VNkNZbHhQX3ZhQXpuNnpJbmU4eFRickh1OThyTjd3OWo0RG9nckp1VDhRci13SEJrd2tKS09ZbFFVN0ZwRUZUaFFYVzlsQ1VwRGhtM2tiV3djYlhDazRwYnNsbTVnSDlpbDQyUTY2Nk1aWWpLNDZiRVRlaC1YRVh4WHQzd0RzWHU3amtoTTBvN0plWTRxRGdWR1psWk5KZGdBYzl0bVE3TE93MVRSWmdJSXc?oc=5",
+    "source": "eia.media",
+    "published": "2026-12-04T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "KZ",
+      "RU"
+    ],
+    "source_domain": "eia.media",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "ru": "Курянин лишился 225 тысяч рублей при покупке квадроцикла у мошенников · EIA"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
     "score": 0
   },
   {
@@ -437632,6 +442482,45 @@
     "score": 0
   },
   {
+    "id": "55586ab1043b43355c86d300",
+    "title": "Sneak peeks from Kaleb Off The Farm show released",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzluUm81TWtHZUVoVDNIRjRwUFpFVWJYbzkyTUpYcDY1cmlGdVJOb2JtOHdRdEVvR2MtLVZyQldzNTZ2VWszZjVGOWZZOVV0djFmbFVKOUNRZVB0bHJ6NDlIOWs1MUdlMklNbnMwaHlYbGVVTkZFR1B3SGc4SkkwT21IY1BFUXN5S04xd3Jma1pFU2VnQkxjRjFWdHRSQQ?oc=5",
+    "source": "Farmers Guide",
+    "published": "2026-12-03T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "GB"
+    ],
+    "source_domain": "www.farmersguide.co.uk",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Sneak peeks from Kaleb Off The Farm show released"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "GB",
+    "source_country": "GB",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "f719ec8d9e4c1eb48a8227e3",
     "title": "YAM INFLATABLES",
     "lang": "en",
@@ -442363,7 +447252,8 @@
     ],
     "query_kinds": [
       "brand_watch",
-      "discovery"
+      "discovery",
+      "event_watch"
     ],
     "translations": {
       "en": "Western Mojave Off-Road Recreation Generates $101 Million a Year, Study Estimates"
@@ -468068,7 +472958,8 @@
       "Europe"
     ],
     "query_kinds": [
-      "discovery"
+      "discovery",
+      "marketing"
     ],
     "translations": {
       "pl": "Li Auto 6 – silniki i dane techniczne"
@@ -476560,6 +481451,167 @@
     "region_basis": "unknown",
     "facts": [],
     "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "271cb23f000e27f91ab3a4a9",
+    "title": "Geely'den dikkat çeken hibrit SUV! Monjaro Plus'ın fiyatı ve özellikleri belli oldu",
+    "lang": "tr",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlhvYW84WDRJMWpab1RXMkl5andWYVJ6Tk95QlNDcXJ3RzVYU0xVUlNPM1ZHbUctbHExWGpNbnl2eTlTQk5VV24tdHhBYmZjeERkcFZIY2N5VjdkRGh1dWZiOE5CaTBWUUtRZzdqTmZIZy1KQnctU1YzOVZfS2ZnMUd1dGFGR0NpR1U0LXdkU1BKZWVPcnBVVnplUmd2Tlhfbnk0czBnRU4zQkhaV2pmWDZzUWFoT1Jo0gG-AUFVX3lxTE95VTN0Ym83OEJpUk1GaWVTMmI4alQwQ2p0eW1vU3daMVZJTk1jV2pfZ0E1NEw0VFJ4RDVGTnBpUHJueVlRSjhCX0w2YTlRejRqZC1JUmpzdW0wZ0k5b0szVDl5SkFidl9ZbTFaTXdjMy1UWG0tRTBCLUpOUkR4REdPTFluamhaRmstdjRWbG1RS2ZTb0E2UTZDVXFwWm5rRXM3bjh6aUNoWjBTd3FaTENaXzhmRk0zQUhNYjUwVWc?oc=5",
+    "source": "İLKSES Gazetesi",
+    "published": "2026-12-01T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "TR"
+    ],
+    "source_domain": "ilkses.com.tr",
+    "query_regions": [
+      "Asia"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "tr": "Geely'den dikkat çeken hibrit SUV! Monjaro Plus'ın fiyatı ve özellikleri belli oldu"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "dd13941104245808a163c371",
+    "title": "Ветеранская организация тагильской ИК-12 отправила в зону СВО квадроцикл и снаряжение",
+    "lang": "ru",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOVo3NmhxVy00SDZEUURPeXZVNElNdTJ2U0s2UnFDTWt2dW5sMzd3NFJrQnpyMVVyUlNNbF80Wm9xOF9ZY3FhNlQ4ZlE3SzlUajhjZDRINjVGWHczQ1RPMkVISmNETlFSOGY4cU4yRFdya1dSZTBrZTYzWkxhUUpGaVBkTkpVWWZFX0FnM3UtbER4MFpDXzQ3ZkZKYkdqVEtFaV9ZekxDbnVmei1o?oc=5",
+    "source": "Твой Континент",
+    "published": "2026-12-01T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:37+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "KZ",
+      "RU"
+    ],
+    "source_domain": "tksmi.ru",
+    "query_regions": [
+      "Russia & CIS"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "ru": "Ветеранская организация тагильской ИК-12 отправила в зону СВО квадроцикл и снаряжение"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
+    "id": "e6e8363dc10d820243c3aa02",
+    "title": "Man sentenced over ink cartridge mountain dumped on farmland",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFl4VTJRUk9kZ2JtNlFLVzNZMGpKdlFmMk9TVmZqVXE4ZmVGX2s0Y1Jaeno1OWhaUzhGVUtiT3I3SHg4NjBGNHNyRnNZRkNzMGxjN09RYklHTUIyYUlMb19rM0x0RUVPY25DN05ZM0dJb3YtcTR1dFFpX2dxOWRzUVRjdjR6MTZhQkJmNm8zYkx6NXRyMGJGZ2FfeDI1V1hxUnk4NW9ZUkt0NENVWGg4?oc=5",
+    "source": "Farmers Guide",
+    "published": "2026-12-01T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "GB"
+    ],
+    "source_domain": "www.farmersguide.co.uk",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "Man sentenced over ink cartridge mountain dumped on farmland"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "GB",
+    "source_country": "GB",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "d79980c925b61006ac230978",
+    "title": "Pinamar: los detalles del hombre que se volcó con un cuatriciclo en La Frontera",
+    "lang": "es",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVGQ2Ukp1WGdQRzNheUZ2M1AtSEhlRFhjc3ZXeFhJWWFwSVhXNEFWVnROY05WbDNQVHg0UmxicFRoX0Utc1ZFcEU0T2stUnhISUhaMFRMQ0gtMVhieERSWFFGeWE0TmRkRE40LXhEbGdfQTdKTU54MFhiNm5JTlBfU1FoMVNwcUdzZGNScmtjNDJaZTl2eGxlT0VLbWVBUjFsM3hTbUFSd1laUjEwTmJ1R0g4SHJ6OWlPXzF4WTQ0WDR4QQ?oc=5",
+    "source": "PINAMAR 24",
+    "published": "2026-12-01T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:40+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AR",
+      "CL",
+      "CO",
+      "ES"
+    ],
+    "source_domain": "pinamar24.com.ar",
+    "query_regions": [
+      "Europe",
+      "Latin America"
+    ],
+    "query_kinds": [
+      "event_watch"
+    ],
+    "translations": {
+      "es": "Pinamar: los detalles del hombre que se volcó con un cuatriciclo en La Frontera"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
     "score": 0
   },
   {
@@ -501279,6 +506331,45 @@
     "score": 0
   },
   {
+    "id": "340c2c6d9f376d43c718f610",
+    "title": "Gjeving | Storstilt redningsøvelse: – Et veldig realistisk scenario",
+    "lang": "da",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcC1RY1lTNHIyWmZsUTlkendJN0tMM25SUW0xWkNfX2xVbzllVF9mbmZmcEFMaFRLQW9tNUltSFhCc3FVaWtQeDFaS1Z2eG5RSkJLX193bHgyTWh3R0Z4SFllNmhMRnFBYUo2ZmdmX2wyb3pzU1lBT0ZkZDl2RGNoNlZndlVKTEdtUlA3VklMRkdxTUp2bXl5MGg5dW0zU0s3QmhPYw?oc=5",
+    "source": "Tvedestrandsposten",
+    "published": "2026-11-30T08:00:00+00:00",
+    "first_seen": "2026-12-27T06:29:36+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "DK"
+    ],
+    "source_domain": "www.tvedestrandsposten.no",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "discovery"
+    ],
+    "translations": {
+      "da": "Gjeving | Storstilt redningsøvelse: – Et veldig realistisk scenario"
+    },
+    "source_tier": "general",
+    "source_search_edition": null,
+    "source_country": null,
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "e5b012d95746f47659af1604",
     "title": "AMS-Nachzahlung: Wer 2027 Geld erhält",
     "lang": "de",
@@ -521327,6 +526418,8 @@
       "Unknown"
     ],
     "editions": [
+      "CL",
+      "CO",
       "ES",
       "MX"
     ],
@@ -1025468,6 +1030561,47 @@
     "mixed_scope": false
   },
   {
+    "id": "9ecc0aeeca32de19524cb123",
+    "title": "John Deere Gator XUV865M",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfcVNUclN1a0wxMUJVNmlMVU1QU0Q2TFBhRDlYcU52azFWZmVOYkhidklmUFlrWVY0SkFMbk5mVjJaN2I4MnJKdjlBSy1zWjBjSDZRZDd3UDRIRktac3Y2b20yV2RFVlIxMWpGc3dpWG4tZw?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-06-07T06:46:42+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "John Deere Gator XUV865M"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "named_vehicle_model",
+    "mixed_scope": false,
+    "companies": [
+      "John Deere"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "no_professional_event",
+    "score": 0
+  },
+  {
     "id": "e587f907510786fc81193534",
     "title": "バンディット400/スズキ ビキニカウル付きVCモデルの販売情報 MFD横浜店",
     "lang": "ja",
@@ -1028877,6 +1034011,88 @@
     "scope_basis": "headline_terms",
     "mixed_scope": false,
     "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "78a0fa3f8f3e0ee28be1d63e",
+    "title": "Polaris Ranger 570 SP Nordic Pro",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IZFdtWF9YWXhhbldFaTJ2Mi1YRjNpZDliWmFuWkpVTFNTanRwS2hzQ2xyTmJKU1UtNjdiZlBzVjVWQk9UbUg0aV85M1I1a21RWDlzb1ZmM182T21hc3lHakt0cWxpVGlWaFVzeDhmSF8xaWZSNlY1WTZpMnE?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-03-26T09:18:29+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Polaris Ranger 570 SP Nordic Pro"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Polaris"
+    ],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
+    "id": "057961b4baed1ec58a2f25b5",
+    "title": "Polaris Ranger 1000 XP Nordic Pro",
+    "lang": "de",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6ZG1wbmIycGhSc2ZMaXV2NmdKVjIwNC1IV0dVTjlVVDhSTHdUcGhaS1NyTVMzQnJoLXNkVTIwOFdQTGpaLVBDbk9XV2J5NzdzVnV1bFlwdEdVeFNpaWpmb244T2pJUFowTjR5RWp1bEsyc1BzamtucVRfYnFUZw?oc=5",
+    "source": "Landwirt.com",
+    "published": "2026-03-26T08:27:55+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "AT"
+    ],
+    "source_domain": "www.landwirt.com",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "de": "Polaris Ranger 1000 XP Nordic Pro"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "AT",
+    "source_country": "AT",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [
+      "Polaris"
+    ],
     "categories": [
       "Other"
     ],
@@ -1040512,6 +1045728,8 @@
       "Unknown"
     ],
     "editions": [
+      "CL",
+      "CO",
       "MX"
     ],
     "source_domain": "www.polaris.com",
@@ -1059849,6 +1065067,45 @@
     "score": 0
   },
   {
+    "id": "bc1fa5af43a39420c907763e",
+    "title": "About Farmers Guide Team",
+    "lang": "en",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zNk9uYUZMWmhvY1c0SFl0VVZYWVRvSldra1YwQV9fM1BOeVdtSXpDVjVLX01qb19SUUdtTnBScXF1b1VlbnBHbHlUZ2U?oc=5",
+    "source": "Farmers Guide",
+    "published": "2020-11-30T12:10:20+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "GB"
+    ],
+    "source_domain": "www.farmersguide.co.uk",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "en": "About Farmers Guide Team"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "GB",
+    "source_country": "GB",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
+  },
+  {
     "id": "3c3f29ec153772d66d3977d3",
     "title": "Купить новые Chevrolet Captiva 2026 года в Казахстане — Kolesa",
     "lang": "ru",
@@ -1069147,6 +1074404,45 @@
     "score": 0,
     "scope_basis": "headline_terms",
     "mixed_scope": false
+  },
+  {
+    "id": "0ae543917e971e630da229cf",
+    "title": "Fiche technique Tracteurs LINDNER Lintrac 90 de 2016",
+    "lang": "fr",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGZHUkoza1VSbjJBQ2NDNEdBc18wb0JRN3RUWGEwdVhISXJvLXA2M19jNWZON3NqUWJfb2lObEJxbTFOWnlqeHhBeG5UTzZVaDhPNDB0QmNsLXRtOVpQOFJjWTZkNkZ5d3BVWkN5XzFHOUZmNHU5cUE4cmRtUV9qeDJ4VDc5WFo4dHJ1Qmg2LUVaZ211QktfcW90Q0o5M04y?oc=5",
+    "source": "Terre-net",
+    "published": "2017-06-28T06:08:43+00:00",
+    "first_seen": "2026-12-27T06:29:38+00:00",
+    "regions": [
+      "Unknown"
+    ],
+    "editions": [
+      "FR"
+    ],
+    "source_domain": "www.terre-net.fr",
+    "query_regions": [
+      "Europe"
+    ],
+    "query_kinds": [
+      "site"
+    ],
+    "translations": {
+      "fr": "Fiche technique Tracteurs LINDNER Lintrac 90 de 2016"
+    },
+    "source_tier": "trade",
+    "source_search_edition": "FR",
+    "source_country": "FR",
+    "scope_basis": "headline_terms",
+    "mixed_scope": false,
+    "companies": [],
+    "categories": [
+      "Other"
+    ],
+    "roles": [],
+    "region_basis": "unknown",
+    "facts": [],
+    "reason": "outside_product_scope",
+    "score": 0
   },
   {
     "id": "e450756dd3d4266cf189b184",
